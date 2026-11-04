@@ -3,1656 +3,430 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-<title id="page-title">Produto | COR &amp; FLOR</title>
-<meta name="description" content="COR & FLOR, moda feminina premium. Peças que celebram quem você é, com a delicadeza que você merece." />
+<title>Peça | COR &amp; FLOR</title>
+<meta name="description" content="Moda feminina da Cor &amp; Flor, em Brasília. Veja os detalhes da peça e faça o pedido pelo WhatsApp." />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="theme-color" content="#FBF6F2" />
+<link rel="icon" type="image/webp" href="assets/logo-nova.webp?v=2">
 
-<link rel="icon" type="image/png" href="assets/logo-nova.webp">
-
-<!-- Preconnect para fontes e CDN de icons -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://yynukxtyiiuwjcmqiktr.supabase.co" crossorigin>
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
-
-<!-- Carrega fontes sem bloquear renderização -->
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap" onload="this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
-
-<!-- Preload do logo -->
-<link rel="preload" as="image" href="assets/logo-nova.webp">
-
-<link rel="stylesheet" href="styles.css?v=6" />
-<style>
-  /* ── Calculadora de frete na página do produto ── */
-  .prod-freight { margin: 18px 0 4px; border: 1px solid rgba(212,103,154,.2); border-radius: 12px; padding: 16px 18px; background: #fdfaf8; }
-  .prod-freight__label { font-family: var(--sans); font-size: 11px; font-weight: 700; color: var(--rose-deep); text-transform: uppercase; letter-spacing: 1.2px; display: flex; align-items: center; gap: 7px; margin-bottom: 12px; }
-  .prod-freight__row { display: flex; gap: 8px; }
-  .prod-freight__input { flex: 1; padding: 10px 14px; border: 1.5px solid rgba(212,103,154,.25); border-radius: 8px; font-family: var(--sans); font-size: 14px; color: var(--ink); outline: none; background: #fff; transition: border-color .15s; }
-  .prod-freight__input:focus { border-color: var(--rose); }
-  .prod-freight__btn { padding: 10px 18px; background: var(--rose); color: #fff; border: none; border-radius: 8px; font-family: var(--sans); font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; transition: background .15s; }
-  .prod-freight__btn:hover { background: var(--rose-deep); }
-  .prod-freight__link { display: inline-block; margin-top: 8px; font-size: 11px; color: var(--warm-gray); text-decoration: none; }
-  .prod-freight__link:hover { color: var(--rose); text-decoration: underline; }
-  #freight-result { margin-top: 10px; }
-  .freight-loading { font-size: 13px; color: var(--warm-gray); margin: 0; }
-  .freight-err { font-size: 13px; color: #c0392b; margin: 0; }
-  .freight-free-msg { font-size: 13px; color: #2e7d4f; font-weight: 500; background: rgba(46,125,79,.07); padding: 10px 14px; border-radius: 8px; margin: 0; }
-  .freight-opt-row { display: flex; align-items: center; padding: 8px 0; border-bottom: 1px solid rgba(212,103,154,.1); gap: 10px; }
-  .freight-opt-row:last-of-type { border-bottom: none; }
-  .freight-opt-name { font-family: var(--sans); font-size: 13px; font-weight: 700; color: var(--ink); min-width: 55px; }
-  .freight-opt-days { flex: 1; font-size: 12px; color: var(--warm-gray); }
-  .freight-opt-price { font-family: var(--serif); font-size: 15px; color: var(--rose-deep); font-weight: 600; }
-  .freight-tip { font-size: 11px; color: var(--warm-gray); margin: 8px 0 0; padding: 8px 12px; background: rgba(212,103,154,.05); border-radius: 6px; }
-</style>
-
-<!-- Bootstrap Icons carregado de forma não-bloqueante -->
-<link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" onload="this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" onload="this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"></noscript>
+<link rel="stylesheet" href="catalogo.css?v=1" />
 </head>
-<body>
+<body class="has-mbar">
 
-<!-- ===== REUSABLE SVG SYMBOLS ===== -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="cf-flor" viewBox="-50 -50 100 100">
-      <g class="flor">
-        <g fill="currentColor">
-          <path d="M 0,-4 C -10,-6 -20,-18 -16,-32 C -10,-44 4,-44 6,-32 C 8,-22 6,-12 0,-4 Z" transform="rotate(0)"/>
-          <path d="M 0,-4 C -10,-6 -20,-18 -16,-32 C -10,-44 4,-44 6,-32 C 8,-22 6,-12 0,-4 Z" transform="rotate(45)"/>
-          <path d="M 0,-4 C -10,-6 -20,-18 -16,-32 C -10,-44 4,-44 6,-32 C 8,-22 6,-12 0,-4 Z" transform="rotate(90)"/>
-          <path d="M 0,-4 C -10,-6 -20,-18 -16,-32 C -10,-44 4,-44 6,-32 C 8,-22 6,-12 0,-4 Z" transform="rotate(135)"/>
-          <path d="M 0,-4 C -10,-6 -20,-18 -16,-32 C -10,-44 4,-44 6,-32 C 8,-22 6,-12 0,-4 Z" transform="rotate(180)"/>
-          <path d="M 0,-4 C -10,-6 -20,-18 -16,-32 C -10,-44 4,-44 6,-32 C 8,-22 6,-12 0,-4 Z" transform="rotate(225)"/>
-          <path d="M 0,-4 C -10,-6 -20,-18 -16,-32 C -10,-44 4,-44 6,-32 C 8,-22 6,-12 0,-4 Z" transform="rotate(270)"/>
-          <path d="M 0,-4 C -10,-6 -20,-18 -16,-32 C -10,-44 4,-44 6,-32 C 8,-22 6,-12 0,-4 Z" transform="rotate(315)"/>
-        </g>
-        <circle cx="0" cy="0" r="4.5" fill="#FDF8F5"/>
-        <circle cx="0" cy="0" r="2.2" fill="currentColor"/>
-      </g>
-    </symbol>
-
-    <symbol id="cf-petal" viewBox="-25 -45 50 50">
-      <path d="M 0,-4 C -10,-6 -20,-18 -16,-32 C -10,-44 4,-44 6,-32 C 8,-22 6,-12 0,-4 Z" fill="currentColor"/>
-    </symbol>
-
-    <symbol id="cf-logo-full" viewBox="0 0 200 90">
-      <g transform="translate(100,28)">
-        <g transform="scale(0.42)" style="color:#D4679A">
-          <use href="#cf-flor"/>
-        </g>
-      </g>
-      <text x="100" y="68" text-anchor="middle"
-            font-family="'Playfair Display', serif" font-weight="600" font-size="22"
-            letter-spacing="2" fill="#1C1414">COR <tspan fill="#9B3068" font-style="italic">&amp;</tspan> FLOR</text>
-      <path d="M 50,80 C 80,76 130,84 150,78" stroke="#F4C9D8" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.85"/>
-    </symbol>
-
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
-    <symbol id="i-heart-fill" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z" fill="currentColor"/></symbol>
-    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
-    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-
-    <symbol id="i-soul" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="3"/><path d="M24 10c4 4 4 8 0 14M24 38c-4-4-4-8 0-14M10 24c4-4 8-4 14 0M38 24c-4 4-8 4-14 0"/></g></symbol>
-    <symbol id="i-truck" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h22v18H4zM26 20h11l5 6v6H26z"/><circle cx="13" cy="36" r="3"/><circle cx="33" cy="36" r="3"/></g></symbol>
-    <symbol id="i-return" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 24a14 14 0 1 0 4.2-10"/><path d="M14 6v9h9"/></g></symbol>
-    <symbol id="i-card" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="12" width="36" height="24" rx="2"/><path d="M6 20h36M12 30h6"/></g></symbol>
-
-    <symbol id="s-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></g></symbol>
-    <symbol id="s-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M11 7a3.5 3.5 0 0 1 4 3.5c0 2-1.5 3.5-3 3.5-1 0-1.5-.5-1.5-1.5L9 21"/></g></symbol>
-    <symbol id="s-tt" viewBox="0 0 24 24"><path d="M15 3v9.5a3.5 3.5 0 1 1-3.5-3.5h.5V12h-.5a1.5 1.5 0 1 0 1.5 1.5V3h2c.2 2 1.8 3.5 4 3.7v2C17.5 8.6 16 7.9 15 6.7Z" fill="currentColor"/></symbol>
-    <symbol id="s-wa" viewBox="0 0 24 24"><path d="M3.5 20.5 5 16a8 8 0 1 1 3 3l-4.5 1.5Zm6.3-5.8c.3.6 1.1 1.4 2 1.7s1.5.2 2-.2c.4-.3.6-.7.6-1l-.3-.4-1.7-.8c-.2 0-.4 0-.5.2l-.4.5c-.2.2-.4.2-.6.1-.7-.3-1.4-.9-1.9-1.7-.1-.2 0-.4.1-.5l.4-.4c.2-.2.2-.3.1-.5L8.9 9.5c-.1-.3-.3-.3-.5-.3-.6 0-1.2.3-1.4.7-.4.6-.4 1.4 0 2.4.4.8 1 1.7 1.8 2.4Z" fill="currentColor"/></symbol>
-  </defs>
-</svg>
-
-
-
-<!-- ===== NAVBAR ===== -->
-<header id="nav" class="nav is-scrolled">
+<header class="nav is-scrolled" id="nav">
   <div class="nav__inner">
-    <button class="nav__burger" id="burger" aria-label="Abrir menu">
-      <svg width="24" height="24"><use href="#i-menu"/></svg>
-    </button>
-
-    <a class="logo" href="index.html" aria-label="COR & FLOR">
-      <img src="assets/logo-nova.webp" class="logo__img" alt="COR &amp; FLOR">
-    </a>
-
     <nav class="nav__links" aria-label="Principal">
-      <a href="index.html#categorias">Coleções</a>
-      <a href="index.html#novidades">Novidades</a>
-      <a href="index.html#lookbook">Lookbook</a>
-      <a href="index.html#contato">Contato</a>
+      <a href="categoria.html">Catálogo</a>
+      <a href="index.html#colecoes">Coleções</a>
+      <a href="index.html#como-pedir">Como pedir</a>
+      <a href="index.html#loja">A loja</a>
     </nav>
-
+    <button class="ic-btn nav__burger" id="burger" aria-label="Abrir menu">
+      <svg class="ic" viewBox="0 0 24 24"><path d="M4 8h16M4 16h11"/></svg>
+    </button>
+    <a class="nav__logo" href="index.html" aria-label="COR &amp; FLOR, início">
+      <img src="assets/logo-nova.webp" width="279" height="159" alt="COR &amp; FLOR">
+    </a>
     <div class="nav__actions">
-      <button class="ic-btn" aria-label="Buscar"><svg width="20" height="20"><use href="#i-search"/></svg></button>
-      <button class="ic-btn" aria-label="Favoritos"><svg width="20" height="20"><use href="#i-heart"/></svg></button>
-      <button class="ic-btn ic-btn--cart" id="open-cart" aria-label="Carrinho">
-        <svg width="20" height="20"><use href="#i-bag"/></svg>
-        <span class="ic-btn__count" id="cart-count">0</span>
+      <button class="ic-btn" id="open-sel" aria-label="Minha seleção">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="ic-btn__count" data-sel-count>0</span>
       </button>
+      <a class="btn btn--wa nav__wa" data-wa href="https://wa.me/5561999219841">Fale com a gente</a>
     </div>
   </div>
 </header>
 
-
-<!-- ===== MOBILE MENU ===== -->
 <div class="mmenu" id="mmenu" aria-hidden="true">
-  <button class="mmenu__close" id="mmenu-close" aria-label="Fechar menu">
-    <svg width="22" height="22"><use href="#i-x"/></svg>
-  </button>
-  <div class="mmenu__logo">
-    <img src="assets/logo-nova.webp" class="mmenu__logo-img" alt="COR &amp; FLOR">
-  </div>
+  <button class="mmenu__close" id="mmenu-close" aria-label="Fechar menu"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   <nav class="mmenu__links">
-    <a href="index.html#categorias">Coleções</a>
-    <a href="index.html#novidades">Novidades</a>
-    <a href="index.html#lookbook">Lookbook</a>
-    <a href="index.html#contato">Contato</a>
+    <a href="index.html">Início</a>
+    <a href="categoria.html">Catálogo</a>
+    <a href="index.html#como-pedir">Como pedir</a>
+    <a href="index.html#loja">A loja</a>
+    <a href="#" data-open-sel>Minha seleção</a>
   </nav>
   <div class="mmenu__foot">
-    <p class="mmenu__tag"><em>Cor</em> porque a vida pede. <em>Flor</em> porque você merece.</p>
+    <a class="btn btn--wa btn--block" data-wa href="https://wa.me/5561999219841">Pedir pelo WhatsApp</a>
+    <p>Bloco D, Loja 37, Asa Norte, Brasília/DF</p>
   </div>
 </div>
 
+<main>
+  <section class="pdp">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Você está em">
+        <a href="index.html">Início</a><span aria-hidden="true">/</span>
+        <a href="categoria.html" id="bc-cat">Catálogo</a><span aria-hidden="true">/</span>
+        <span id="bc-name">Peça</span>
+      </nav>
 
-<main id="top">
-
-<!-- ===== BREADCRUMB ===== -->
-<nav class="breadcrumb" id="breadcrumb" aria-label="Navegação">
-  <a href="index.html">Home</a>
-  <span class="breadcrumb__sep">›</span>
-  <a href="index.html#novidades" id="bc-cat">Categoria</a>
-  <span class="breadcrumb__sep">›</span>
-  <span id="bc-name">Produto</span>
-</nav>
-
-
-<!-- ===== PRODUTO DETAIL ===== -->
-<section class="prod-detail">
-  <button class="prod-back-btn" onclick="history.length > 1 ? history.back() : (window.location.href='index.html')">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
-    Voltar
-  </button>
-  <div class="prod-detail__inner">
-
-    <!-- Media -->
-    <div class="prod-detail__media">
-      <div class="prod-detail__img-main" id="img-main-wrap">
-        <img id="prod-main-img" src="" alt="">
-        <video id="prod-main-video" preload="none" style="display:none;width:100%;height:100%;object-fit:cover;border-radius:inherit" controls playsinline></video>
-      </div>
-      <div class="prod-detail__thumbs" id="prod-thumbs"></div>
-    </div>
-
-    <!-- Info -->
-    <div class="prod-detail__info">
-      <div id="prod-badge-wrap"></div>
-      <div class="prod-detail__cat" id="prod-cat"></div>
-      <h1 class="prod-detail__name" id="prod-name"></h1>
-      <div class="prod-detail__stars">
-        ★★★★★ <span id="prod-rating">(24 avaliações)</span>
-      </div>
-      <div class="prod-detail__price">
-        <span class="prod-detail__price-now" id="prod-price-now"></span>
-        <span class="prod-detail__price-was" id="prod-price-was"></span>
-      </div>
-      <div class="prod-detail__installments" id="prod-installments"></div>
-
-      <div class="prod-detail__sep"></div>
-
-      <!-- Opções de peças (conjuntos vendidos separadamente) -->
-      <div id="piece-opt-wrap"></div>
-
-      <!-- Cor -->
-      <div class="prod-detail__opt" id="color-opt">
-        <div class="prod-detail__opt-label">
-          Cor: <strong id="color-label"></strong>
+      <div class="pdp__grid">
+        <div class="gallery" data-allow-zoom>
+          <div class="gallery__thumbs" id="thumbs"></div>
+          <div class="gallery__main reveal-img is-in" id="gmain">
+            <div class="gallery__track" id="track"><figure><div class="card__media" style="height:100%;border-radius:0"></div></figure></div>
+            <button class="gallery__zoom" id="zoom" aria-label="Ampliar foto"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></button>
+            <div class="gallery__dots" id="gdots"></div>
+          </div>
         </div>
-        <div class="prod-detail__colors" id="prod-colors"></div>
-      </div>
 
-      <!-- Tamanho -->
-      <div class="prod-detail__opt" id="size-opt">
-        <div class="prod-detail__opt-label">
-          Tamanho: <strong id="size-label"></strong>
-          <button class="size-guide-btn" onclick="openSizeGuide()">Guia de tamanhos</button>
-        </div>
-        <div class="prod-detail__sizes" id="prod-sizes"></div>
-      </div>
+        <div class="pdp__info">
+          <span class="eyebrow fade-up" id="p-cat">Coleção</span>
+          <h1 class="display pdp__name" id="p-name">&nbsp;</h1>
+          <div class="price pdp__price fade-up d1" id="p-price"></div>
+          <span class="pdp__status fade-up d1" id="p-status">Disponível para pedido</span>
+          <p class="pdp__desc fade-up d2" id="p-desc"></p>
 
-      <!-- Quantidade -->
-      <div class="prod-detail__opt">
-        <div class="prod-detail__opt-label">Quantidade</div>
-        <div class="prod-qty">
-          <button id="qty-minus" aria-label="Diminuir">−</button>
-          <span id="qty-val">1</span>
-          <button id="qty-plus" aria-label="Aumentar">+</button>
-        </div>
-      </div>
+          <div class="fade-up d2">
+            <div class="opt" id="opt-piece" hidden>
+              <div class="opt__label">Opção <b id="lbl-piece"></b></div>
+              <div class="chips" id="chips-piece"></div>
+            </div>
+            <div class="opt" id="opt-color" hidden>
+              <div class="opt__label">Cor <b id="lbl-color"></b></div>
+              <div class="chips" id="chips-color"></div>
+            </div>
+            <div class="opt" id="opt-size" hidden>
+              <div class="opt__label">Tamanho <b id="lbl-size">Escolha um tamanho</b></div>
+              <div class="chips" id="chips-size"></div>
+            </div>
 
-      <!-- CTAs -->
-      <div class="prod-detail__ctas">
-        <button class="btn btn--primary prod-cta-main" id="btn-add-cart">
-          <svg width="18" height="18"><use href="#i-bag"/></svg>
-          Adicionar ao Carrinho
-        </button>
-        <button class="prod-fav-btn" id="btn-fav" aria-label="Favoritar">
-          <svg width="20" height="20"><use href="#i-heart" id="fav-icon"/></svg>
-        </button>
-      </div>
-      <button class="btn btn--outline prod-buy-now" id="btn-buy-now">
-        Comprar Agora →
-      </button>
+            <div class="pdp__actions">
+              <a class="btn btn--wa btn--block" id="btn-wa" href="#" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm4.52 12c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+                <span id="btn-wa-txt">Pedir no WhatsApp</span>
+              </a>
+              <button class="btn btn--ghost btn--block" id="btn-add" type="button">
+                <svg class="ic" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M12 12v5M9.5 14.5h5"/></svg>
+                Adicionar à minha seleção
+              </button>
+            </div>
+          </div>
 
-      <!-- Perks -->
-      <div class="prod-detail__perks">
-        <div>Frete grátis acima de R$ 299</div>
-        <div>Troca fácil em 30 dias</div>
-        <div>Até 10× sem juros</div>
-        <div>Pagamento seguro</div>
-      </div>
+          <div class="pdp__trust fade-up d3">
+            <div><svg class="ic" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/></svg>Atendimento humano no WhatsApp</div>
+            <div><svg class="ic" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Enviamos para todo o Brasil</div>
+            <div><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Retire na loja da Asa Norte</div>
+          </div>
 
-      <!-- Calculadora de Frete -->
-      <div class="prod-freight">
-        <div class="prod-freight__label">
-          <svg width="16" height="16" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h22v18H4z"/><path d="M26 20h11l5 6v6H26z"/><circle cx="13" cy="36" r="3"/><circle cx="33" cy="36" r="3"/></svg>
-          Calcular frete
-        </div>
-        <div class="prod-freight__row">
-          <input class="prod-freight__input" type="text" id="freight-cep-input" placeholder="00000-000" maxlength="9" inputmode="numeric">
-          <button class="prod-freight__btn" onclick="calcProdFreight()">Calcular</button>
-        </div>
-        <div id="freight-result"></div>
-        <a class="prod-freight__link" href="https://buscacepinter.correios.com.br/app/endereco/index.php" target="_blank" rel="noopener">Não sei meu CEP →</a>
-      </div>
-
-      <!-- Descrição -->
-      <p class="prod-detail__desc" id="prod-desc"></p>
-
-      <!-- Accordion -->
-      <div class="prod-accordion" id="prod-accordion">
-        <div class="prod-acc-item">
-          <button class="prod-acc-btn" onclick="toggleAcc(this)">
-            Material &amp; Composição <i class="bi bi-plus"></i>
-          </button>
-          <div class="prod-acc-body" id="acc-material"></div>
-        </div>
-        <div class="prod-acc-item">
-          <button class="prod-acc-btn" onclick="toggleAcc(this)">
-            Cuidados com a Peça <i class="bi bi-plus"></i>
-          </button>
-          <div class="prod-acc-body" id="acc-care"></div>
-        </div>
-        <div class="prod-acc-item">
-          <button class="prod-acc-btn" onclick="toggleAcc(this)">
-            Modelagem &amp; Caimento <i class="bi bi-plus"></i>
-          </button>
-          <div class="prod-acc-body" id="acc-fit"></div>
+          <div class="acc fade-up d3" id="acc"></div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-
-<!-- ===== RELACIONADOS ===== -->
-<section class="related">
-  <header class="sec-head sec-head--center">
-    <span class="sec-eyebrow">✦ VOCÊ TAMBÉM VAI AMAR</span>
-    <h2 class="sec-title">Outras <em>peças para você.</em></h2>
-  </header>
-  <div class="news__grid" id="related-grid"></div>
-</section>
-
-<!-- ===== AVALIAÇÕES ===== -->
-<section class="reviews-section" id="reviews-section">
-  <div class="reviews-section__head">
-    <h2 class="reviews-section__title">Avaliações</h2>
-    <div class="reviews-section__summary">
-      <span class="reviews-stars-big">★★★★★</span>
-      <span id="reviews-count-label" style="color:var(--warm-gray);font-size:14px"></span>
+  <section class="sec" id="related-sec" style="padding-top:0" hidden>
+    <div class="wrap">
+      <header class="sec-head">
+        <div>
+          <span class="eyebrow">Combina com você</span>
+          <h2 class="title" data-split>Você também <em>vai amar</em></h2>
+        </div>
+        <a class="link-arrow" id="related-more" href="categoria.html"><span>Ver a coleção</span><svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-5-6 6 6-6 6"/></svg></a>
+      </header>
+      <div class="grid" id="related"></div>
     </div>
-  </div>
-  <div class="reviews-grid" id="reviews-grid"></div>
-</section>
-
+  </section>
 </main>
 
-
-<!-- ===== FOOTER ===== -->
 <footer class="foot">
-  <div class="foot__top">
-    <a class="logo logo--foot" href="index.html" aria-label="COR & FLOR">
-      <div class="logo-on-dark">
-        <img src="assets/logo-nova.webp" class="logo__img" alt="COR &amp; FLOR">
+  <div class="wrap">
+    <div class="foot__top">
+      <div>
+        <a class="foot__logo" href="index.html" aria-label="COR &amp; FLOR"><img src="assets/logo-nova.webp" width="279" height="159" alt="COR &amp; FLOR" loading="lazy"></a>
+        <p class="foot__tag">Cor porque a vida pede. Flor porque você merece.</p>
       </div>
-    </a>
-    <p class="foot__tag"><em>Cor porque a vida pede. Flor porque você merece.</em></p>
-  </div>
-
-  <div class="foot__cols">
-    <div class="foot__col">
-      <h5>Institucional</h5>
-      <a href="#">Nossa história</a>
-      <a href="#">Sustentabilidade</a>
-      <a href="#">Trabalhe conosco</a>
-      <a href="#">Imprensa</a>
-    </div>
-    <div class="foot__col">
-      <h5>Atendimento</h5>
-      <a href="#">Central de ajuda</a>
-      <a href="#">Trocas &amp; devoluções</a>
-      <a href="#">Formas de pagamento</a>
-      <a href="#">Política de privacidade</a>
-    </div>
-    <div class="foot__col">
-      <h5>Categorias</h5>
-      <a href="#">Vestidos &amp; Saias</a>
-      <a href="#">Blusas &amp; Tops</a>
-      <a href="#">Conjuntos</a>
-      <a href="#">Calças</a>
-      <a href="#">Lookbook</a>
-    </div>
-    <div class="foot__col">
-      <h5>Encontre-nos</h5>
-      <div class="foot__social">
-        <a href="#" aria-label="Instagram"><svg width="20" height="20"><use href="#s-ig"/></svg></a>
-        <a href="#" aria-label="Pinterest"><svg width="20" height="20"><use href="#s-pin"/></svg></a>
-        <a href="#" aria-label="TikTok"><svg width="20" height="20"><use href="#s-tt"/></svg></a>
-        <a href="#" aria-label="WhatsApp"><svg width="20" height="20"><use href="#s-wa"/></svg></a>
+      <div class="foot__col">
+        <h4>Catálogo</h4>
+        <a href="categoria.html?cat=vestidos">Vestidos &amp; Saias</a>
+        <a href="categoria.html?cat=conjuntos">Conjuntos</a>
+        <a href="categoria.html?cat=blusas">Blusas &amp; Tops</a>
+        <a href="categoria.html?cat=blazers">Blazers &amp; Coletes</a>
+        <a href="categoria.html">Ver tudo</a>
       </div>
-      <p class="foot__small"><a href="tel:+5561999219841">(61) 99921-9841</a></p>
+      <div class="foot__col">
+        <h4>A loja</h4>
+        <span>Bloco D, Loja 37, Asa Norte</span>
+        <span>Brasília/DF</span>
+        <span>Seg a sex, 9h às 18h</span>
+        <span>Sábado, 9h às 16h</span>
+      </div>
+      <div class="foot__col">
+        <h4>Fale com a gente</h4>
+        <a data-wa href="https://wa.me/5561999219841">WhatsApp</a>
+        <a href="tel:+5561999219841">(61) 99921-9841</a>
+        <div class="foot__social">
+          <a href="https://www.instagram.com/coreflorbrasilia" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a>
+          <a data-wa href="https://wa.me/5561999219841" aria-label="WhatsApp"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/></svg></a>
+          <a href="https://maps.app.goo.gl/VtbjoG5acqUdasAJA" target="_blank" rel="noopener" aria-label="Mapa"><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></a>
+        </div>
+      </div>
     </div>
-  </div>
-
-  <div class="foot__bar">
-    <span>© 2026 Cor &amp; Flor. Todos os direitos reservados.</span>
-    <span>Feito com ✿ em Brasília</span>
+    <div class="foot__big" aria-hidden="true">Cor &amp; Flor</div>
+    <div class="foot__bar">
+      <p><span id="footer-date"></span> · COR &amp; FLOR · Moda feminina em Brasília</p>
+      <p>Bloco D, Loja 37, Asa Norte, Brasília/DF</p>
+      <a class="tel" href="tel:+5561999219841">(61) 99921-9841</a>
+      <p class="muted">© Todos os direitos reservados.</p>
+      <a class="safe-seal" href="https://transparencyreport.google.com/safe-browsing/search?url=https%3A%2F%2Fcoreflor.com.br%2F&amp;hl=pt_BR" target="_blank" rel="noopener noreferrer" title="Verificar a segurança do site no Google Safe Browsing">
+        <svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+        Site Seguro
+      </a>
+    </div>
   </div>
 </footer>
 
-
-<!-- ===== CART SLIDE-OVER ===== -->
-<div class="cart-veil" id="cart-veil" aria-hidden="true"></div>
-<aside class="cart" id="cart" aria-hidden="true" aria-label="Carrinho">
-  <header class="cart__head">
-    <h3 class="cart__title">Meu carrinho <span id="cart-head-count">(0)</span></h3>
-    <button class="ic-btn" id="close-cart" aria-label="Fechar carrinho"><svg width="22" height="22"><use href="#i-x"/></svg></button>
-  </header>
-
-  <div class="cart__banner">
-    <span>✿</span> Falta <strong>R$ 299,00</strong> para frete grátis!
-  </div>
-
-  <ul class="cart__list" id="cart-list">
-    <!-- injected -->
-  </ul>
-
-  <div class="cart__discount">
-    <input type="text" placeholder="Cupom de desconto" />
-    <button>Aplicar</button>
-  </div>
-
-  <dl class="cart__totals">
-    <div><dt>Subtotal</dt><dd id="cart-subtotal">R$ 0,00</dd></div>
-    <div><dt>Frete</dt><dd>Grátis</dd></div>
-    <div class="cart__totals-final"><dt>Total</dt><dd id="cart-total">R$ 0,00</dd></div>
-  </dl>
-
-  <button class="btn btn--primary cart__cta">Finalizar compra</button>
-  <button class="btn btn--link cart__continue" id="cart-continue">Continuar comprando</button>
-</aside>
-
-
-<!-- ===== TOAST ===== -->
-<div id="toast" class="toast" aria-live="polite"></div>
-
-
-<!-- ===== SIZE GUIDE MODAL ===== -->
-<div class="cart-veil" id="sg-veil" aria-hidden="true"></div>
-<div id="sg-modal" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:200;background:#fff;border-radius:20px;padding:36px;max-width:520px;width:calc(100% - 40px);box-shadow:0 40px 100px -20px rgba(28,20,20,.3)">
-  <button onclick="closeSizeGuide()" style="position:absolute;top:14px;right:14px;background:var(--nude);border:none;width:34px;height:34px;border-radius:8px;cursor:pointer;font-size:16px;display:grid;place-items:center">×</button>
-  <h3 style="font-family:var(--serif);margin:0 0 20px;font-size:20px">Guia de Tamanhos</h3>
-  <p style="font-size:12px;color:var(--warm-gray);margin-bottom:16px">Medidas em centímetros</p>
-  <table style="width:100%;border-collapse:collapse;font-size:13px">
-    <thead><tr style="background:var(--nude)">
-      <th style="padding:10px;text-align:left;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--warm-gray)">Tamanho</th>
-      <th style="padding:10px;text-align:center;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--warm-gray)">Busto</th>
-      <th style="padding:10px;text-align:center;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--warm-gray)">Cintura</th>
-      <th style="padding:10px;text-align:center;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--warm-gray)">Quadril</th>
-    </tr></thead>
-    <tbody>
-      <tr style="border-bottom:1px solid rgba(212,103,154,.1)"><td style="padding:10px;font-weight:500">PP / 34–36</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">80–84</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">62–66</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">88–92</td></tr>
-      <tr style="border-bottom:1px solid rgba(212,103,154,.1)"><td style="padding:10px;font-weight:500">P / 36–38</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">84–88</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">66–70</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">92–96</td></tr>
-      <tr style="border-bottom:1px solid rgba(212,103,154,.1)"><td style="padding:10px;font-weight:500">M / 38–40</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">88–92</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">70–74</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">96–100</td></tr>
-      <tr style="border-bottom:1px solid rgba(212,103,154,.1)"><td style="padding:10px;font-weight:500">G / 40–42</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">92–96</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">74–78</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">100–104</td></tr>
-      <tr><td style="padding:10px;font-weight:500">GG / 44–46</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">96–102</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">78–84</td><td style="padding:10px;text-align:center;color:var(--warm-gray)">104–110</td></tr>
-    </tbody>
-  </table>
+<!-- Barra fixa no celular -->
+<div class="mbar" id="mbar">
+  <div class="mbar__price"><small>Valor</small><strong id="mbar-price">&nbsp;</strong></div>
+  <a class="btn btn--wa" id="mbar-wa" href="#" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Z"/></svg>
+    <span id="mbar-txt">Pedir no WhatsApp</span>
+  </a>
 </div>
 
+<!-- Lightbox (zoom liberado aqui dentro) -->
+<div class="lb" id="lb" data-allow-zoom role="dialog" aria-modal="true" aria-label="Fotos da peça">
+  <img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+  <button class="lb__close" id="lb-close" aria-label="Fechar"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lb__prev" id="lb-prev" aria-label="Foto anterior"><svg class="ic" viewBox="0 0 24 24"><path d="M19 12H5m5-6-6 6 6 6"/></svg></button>
+  <button class="lb__next" id="lb-next" aria-label="Próxima foto"><svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-5-6 6 6-6 6"/></svg></button>
+  <span class="lb__count" id="lb-count"></span>
+</div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script src="supabase-client.js?v=6"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/dist/umd/supabase.js"></script>
+<script src="supabase-client.js?v=7"></script>
+<script src="products-data.js?v=5"></script>
+<script src="catalogo.js?v=1"></script>
 <script>
-'use strict';
+(function () {
+  const id = new URLSearchParams(location.search).get('id');
 
-/* ========= CATALOG ========= */
-const CATALOG = [
-  {
-    id: 1, name: "Blusa Drapeado Sereno", category: "Blusa", price: 129, originalPrice: 199.90, badge: "SALE",
-    image: "assets/p-blusa-azul.webp",
-    colors: [{ name: "Azul Sereno", hex: "#9CAEB8" }],
-    sizes: ["36","42"],
-    description: "Blusa de tecido fluido com drapeado assimétrico que valoriza o corpo com suavidade. Ideal para compor looks do dia a dia com elegância descomplicada.",
-    material: "96% viscose, 4% elastano. Tecido leve, fluido e de toque macio. Não amassa.",
-    care: "Lavar à mão ou na máquina em ciclo delicado, água fria. Não torcer. Secar à sombra na horizontal.",
-    fit: "Modelagem solta com queda suave. Veste bem nos tamanhos 34 ao 42. A modelo usa tamanho 36."
-  },
-  {
-    id: 2, name: "Vestido Citrus", category: "Vestido Midi", price: 149, originalPrice: null, badge: "NOVO",
-    image: "assets/p-vestido-laranja.webp",
-    colors: [{ name: "Laranja Citrus", hex: "#F4A05B" }, { name: "Rosa Claro", hex: "#F4C9D8" }],
-    sizes: ["P","M","G"],
-    description: "Vestido midi vibrante em tom citrus, com caimento elegante e corte que valoriza a silhueta. Uma peça que transforma qualquer dia em celebração.",
-    material: "100% algodão com fio egípcio. Tecido respirável, macio e de alta durabilidade.",
-    care: "Lavar na máquina em ciclo delicado com água fria. Passar com ferro morno pelo avesso.",
-    fit: "Modelagem ajustada no busto com saia evazê. Para um caimento soltinho, suba um tamanho."
-  },
-  {
-    id: 3, name: "Conjunto Rosé", category: "Conjunto Cropped", price: 259, originalPrice: null, badge: "NOVO",
-    image: "assets/p-conjunto-rosa.webp",
-    colors: [{ name: "Rosé", hex: "#E29AB0" }, { name: "Nude", hex: "#F9EFF0" }],
-    sizes: ["36","38","40","42"],
-    description: "Conjunto cropped + calça pantalona em tecido de malha rosé. Peças vendidas juntas que combinam conforto e sofisticação em harmonia perfeita.",
-    material: "85% poliéster, 15% elastano. Malha de alta compressão com brilho acetinado.",
-    care: "Lavar à mão com sabão neutro. Não usar amaciante. Secar à sombra.",
-    fit: "Cropped com ajuste abaixo do busto. Calça modelagem slim de cintura alta. Segue tabela padrão."
-  },
-  {
-    id: 4, name: "Body Bronze", category: "Body Drapeado", price: 199, originalPrice: null, badge: "EXCLUSIVO",
-    image: "assets/p-body-marrom.webp",
-    colors: [{ name: "Bronze Escuro", hex: "#7A4234" }, { name: "Caramelo", hex: "#C4956A" }],
-    sizes: ["P"],
-    description: "Body drapeado em tom bronze com abertura profunda nas costas. Peça exclusiva que exige atitude, para noites que ficam na memória.",
-    material: "78% nylon, 22% elastano. Tecido com compressão suave e acabamento fosco premium.",
-    care: "Lavar somente à mão com água fria e sabonete neutro. Secar sobre superfície plana.",
-    fit: "Modelagem colada ao corpo. Recomendamos medir busto e quadril antes de escolher. Disponível em tamanho P."
-  },
-  {
-    id: 5, name: "Saia Cetim Lua", category: "Saia Longa", price: 239, originalPrice: null, badge: null,
-    image: "assets/p-saia-cetim.webp",
-    colors: [{ name: "Prata Lua", hex: "#C9CACE" }, { name: "Preto", hex: "#1C1414" }],
-    sizes: ["36","38","40"],
-    description: "Saia longa de cetim com reflexos suaves que evocam o brilho da lua. Fluida, elegante e atemporal, a peça-chave de um guarda-roupa consciente.",
-    material: "100% poliéster cetinado de gramatura alta. Forro interno em chiffon.",
-    care: "Lavar na máquina em ciclo delicado. Passar com ferro a vapor pelo avesso em temperatura média.",
-    fit: "Cós elástico para conforto máximo. Comprimento midi até o tornozelo (aprox. 90cm)."
-  },
-  {
-    id: 6, name: "Blazer Camélia", category: "Blazer", price: 379, originalPrice: null, badge: "NOVO",
-    image: "assets/p-blazer-caqui.webp",
-    colors: [{ name: "Caqui Camélia", hex: "#8C7350" }, { name: "Preto", hex: "#1C1414" }],
-    sizes: ["38","40","42"],
-    description: "Blazer estruturado em tweed misto com botões dourados e lapela clássica. Transita do trabalho à noite com elegância natural e sem esforço.",
-    material: "60% lã, 35% poliéster, 5% elastano. Forro de seda sintética. Botões em metal dourado.",
-    care: "Limpeza a seco recomendada. Para lavagem em casa, ciclo delicado em água fria.",
-    fit: "Modelagem slim com ombros levemente estruturados. Caimento alinhado ao corpo. Comprimento no quadril."
-  },
-  {
-    id: 7, name: "Regata Pérola", category: "Regata Cetim", price: 89, originalPrice: 139.90, badge: "SALE",
-    image: "assets/p-regata-branca.webp",
-    colors: [{ name: "Pérola", hex: "#F5F2EC" }, { name: "Bege", hex: "#E8DDD0" }],
-    sizes: ["P","M","G","GG"],
-    description: "Regata de cetim leve com alças finas e bojo removível. Uma peça versátil que funciona sozinha ou por baixo de sobreposições com charme discreto.",
-    material: "100% seda sintética cetinada. Bojo em esponja removível. Alças reguláveis.",
-    care: "Lavar somente à mão com sabonete neutro. Não torcer. Secar à sombra deitada sobre toalha.",
-    fit: "Modelagem ajustada com bojo leve. Para usar por baixo de blazers e sobreposições, suba um tamanho."
-  },
-  { id: 8, name: "Conjunto Cargo Azul", category: "conjuntos", price: 199.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-cargo-azul.webp", colors: [{ name: "Azul Claro", hex: "#8FA8C0" }, { name: "Preto", hex: "#1C1414" }],
-    sizes: ["P","M","G"], description: "Conjunto urbano com calça cargo azul de cintura alta e body preto gola alta. Combinação arrojada que une estilo despojado e feminilidade com muita personalidade.",
-    material: "Calça em gabardine leve com bolsos laterais. Body em malha elástica.", care: "Lavar na máquina ciclo delicado, água fria.", fit: "Calça de cintura alta modelagem ampla. Body ajustado." },
-  { id: 9, name: "Conjunto Linho Bege", category: "conjuntos", price: 179.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-conj-bege.webp", colors: [{ name: "Bege Off-White", hex: "#E8DDD0" }],
-    sizes: ["P","M","G","GG"], description: "Conjunto elegante em linho bege com short de cintura alta e blusa estruturada. Perfeito para almoços e eventos ao ar livre com toda a sofisticação.",
-    material: "70% linho, 30% viscose.", care: "Lavar ciclo delicado, água fria.", fit: "Short cintura alta. Blusa modelagem reta." },
-  { id: 10, name: "Macacão Glamour Nude", category: "conjuntos", price: 239.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-macacao-nude.webp", colors: [{ name: "Nude", hex: "#C4956A" }, { name: "Bege", hex: "#E8DDD0" }],
-    sizes: ["P","M","G"], description: "Macacão curto em tom nude com cinto dourado que valoriza a silhueta. Versátil para o trabalho e à noite.",
-    material: "95% poliéster, 5% elastano.", care: "Lavar à mão água fria.", fit: "Ajustada, decote V. Cinto removível." },
-  { id: 11, name: "Conjunto Preto Refinado", category: "conjuntos", price: 199.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-conj-preto.webp", colors: [{ name: "Preto", hex: "#1C1414" }],
-    sizes: ["P","M","G","GG"], description: "Conjunto preto atemporal com short de alfaiataria e blusa sem mangas. Cinto dourado incluso.",
-    material: "Crepe de alta qualidade. Cinto metal dourado incluso.", care: "Ciclo delicado.", fit: "Short cintura alta. Blusa alças largas." },
-  { id: 12, name: "Tricot Rosê Manguinha", category: "blusas", price: 159.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-tricot-rose.webp", colors: [{ name: "Rosê", hex: "#C4826A" }, { name: "Caramelo", hex: "#C4956A" }],
-    sizes: ["P","M","G"], description: "Blusa tricot rosê one-shoulder com manga fina e textura canelada. Elegância casual para o dia a dia.",
-    material: "80% viscose, 20% poliamida. Tricot canelado.", care: "Lavar à mão água fria.", fit: "Ajustada, one-shoulder." },
-  { id: 13, name: "Tricot Marrom Gola Alta", category: "blusas", price: 189.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-tricot-marrom.webp", colors: [{ name: "Marrom Chocolate", hex: "#4A2F1A" }, { name: "Caramelo", hex: "#C4956A" }],
-    sizes: ["P","M","G","GG"], description: "Tricot de gola alta marrom chocolate com textura torcida. Peça de inverno que não abre mão da elegância.",
-    material: "60% lã merino, 40% acrílico.", care: "Lavar à mão sabão especial para lã.", fit: "Modelagem solta, gola alta dobrável." },
-  { id: 14, name: "Look Tricot Cinza + Short Saia", category: "conjuntos", price: 189.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-look-cinza.webp", colors: [{ name: "Cinza", hex: "#9A9A9A" }, { name: "Marrom", hex: "#6B4226" }],
-    sizes: ["P","M","G"], description: "Look com tricot cropped cinza e short saia de couro marrom. Contraste de texturas editorial cheio de atitude.",
-    material: "Tricot viscose canelada. Short saia couro ecológico.", care: "Tricot: mão. Short: pano úmido.", fit: "Tricot cropped assimétrico. Short cintura alta." },
-  { id: 15, name: "Look Tricot Azul + Calça Couro", category: "conjuntos", price: 189.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-look-azul.webp", colors: [{ name: "Azul Marinho", hex: "#1A2744" }, { name: "Preto", hex: "#1C1414" }],
-    sizes: ["P","M","G"], description: "Tricot azul marinho com calça de couro preta. Look poderoso para ocasiões especiais.",
-    material: "Tricot viscose grossa. Calça couro ecológico com elastano.", care: "Tricot: mão. Calça: pano úmido.", fit: "Tricot cropped one-shoulder. Calça slim cintura alta." },
-  { id: 16, name: "Macacão Estampa Zebra", category: "conjuntos", price: 299.90, originalPrice: null, badge: "EXCLUSIVO",
-    image: "assets/lj-macacao-zebra.webp", colors: [{ name: "Animal Print", hex: "#F5F0E8" }],
-    sizes: ["P","M","G"], description: "Macacão pantalona em estampa zebra com ombro único e lenço coordenado. Para quem não tem medo de ser notada.",
-    material: "100% viscose estampa animal print exclusiva.", care: "Ciclo delicado. Sem alvejante.", fit: "Ampla pantalona. Ombro único. Lenço e cinto inclusos." },
-  { id: 17, name: "Conjunto Off-White Drapeado", category: "conjuntos", price: 229.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-conj-offwhite.webp", colors: [{ name: "Off-White", hex: "#F5F0E8" }, { name: "Bege", hex: "#E8DDD0" }],
-    sizes: ["P","M","G"], description: "Top drapeado assimétrico e short saia off-white. Elegância e leveza para eventos sofisticados.",
-    material: "95% poliéster, 5% elastano. Drapeado fluido.", care: "Lavar à mão água fria.", fit: "Top drapeado com amarração. Short saia cós elástico." },
-  { id: 18, name: "Corset Preto", category: "blusas", price: 129.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-corset-preto.webp", colors: [{ name: "Preto", hex: "#1C1414" }],
-    sizes: ["P","M","G"], description: "Corset preto estruturado que define a silhueta com elegância. Versátil por dentro de calças e saias.",
-    material: "Tecido estruturado com barbatanas e forro. Fechamento frontal.", care: "Somente à mão, cuidado nas barbatanas.", fit: "Estruturado, consulte tabela de medidas de busto." },
-  { id: 19, name: "Vestido Verde Longo Renda", category: "vestidos", price: 299.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-vestido-verde.webp", colors: [{ name: "Verde Esmeralda", hex: "#2E7D4F" }],
-    sizes: ["P","M","G"], description: "Vestido longo verde esmeralda com renda bordada e recorte lateral. Deslumbrante para ocasiões especiais.",
-    material: "Crepe com renda em poliéster bordada artesanalmente.", care: "Limpeza a seco recomendada.", fit: "Ajustada no busto, saia fluida. Recorte lateral com elástico." },
-  { id: 20, name: "Vestido Preto Paetê", category: "vestidos", price: 249.90, originalPrice: null, badge: "EXCLUSIVO",
-    image: "assets/lj-vestido-paete.webp", colors: [{ name: "Preto", hex: "#1C1414" }],
-    sizes: ["P","M","G"], description: "Vestido curto preto com saia em paetê brilhante e top recortado. A pedida para noites inesquecíveis.",
-    material: "Top em tecido elástico. Saia em paetê costurado à mão.", care: "Limpeza a seco.", fit: "Top ajustado com recorte. Saia rodada acima do joelho." },
-  { id: 21, name: "Colete Vermelho", category: "blazers", price: 99.90, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-colete-vermelho.webp", colors: [{ name: "Vermelho", hex: "#C0392B" }, { name: "Preto", hex: "#1C1414" }],
-    sizes: ["P","M","G","GG"], description: "Colete vermelho com botões dourados para looks poderosos. Peça coringa que transforma qualquer produção.",
-    material: "Crepe de alta qualidade com forro. Botões metal dourado.", care: "Ciclo delicado ou limpeza a seco.", fit: "Ajustada, sem mangas, comprimento na cintura." },
-  { id: 22, name: "Macacão Branco One-Shoulder", category: "conjuntos", price: 389.90, originalPrice: null, badge: "EXCLUSIVO",
-    image: "assets/lj-macacao-branco.webp", colors: [{ name: "Branco", hex: "#FAFAFA" }, { name: "Off-White", hex: "#F5F0E8" }],
-    sizes: ["38","40","42"], description: "Macacão pantalona branco one-shoulder com drapeado sofisticado. Para eventos formais que exigem elegância impecável.",
-    material: "100% viscose premium com elastano. Acabamento alta costura.", care: "Limpeza a seco recomendada.", fit: "Pantalona cintura alta. Ombro único estruturado. Números 38, 40 e 42." },
-  { id: 23, name: "Cropped Couro Caramelo", category: "blusas", price: 189.00, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-cropped-caramelo.webp", colors: [{ name: "Caramelo", hex: "#C4956A" }, { name: "Preto", hex: "#1C1414" }],
-    sizes: ["P","G"], description: "Cropped em couro ecológico caramelo com bojo embutido. Eleva qualquer look com atitude e feminilidade sofisticada.",
-    material: "Couro ecológico premium com forro e bojo removível.", care: "Pano úmido suave. Condicionador de couro.", fit: "Ajustada, bojo embutido. Disponível P e G." },
-  { id: 24, name: "Short Couro Preto", category: "calcas", price: 69.90, originalPrice: 99.90, badge: "SALE",
-    image: "assets/lj-short-couro.webp", colors: [{ name: "Preto", hex: "#1C1414" }],
-    sizes: ["P","M","G"], description: "Short de couro ecológico preto com cinto de argolas e cintura alta. Rock e feminilidade para looks ousados.",
-    material: "Couro ecológico com forro. Cinto de argolas removível incluso.", care: "Pano úmido. Não lavar na máquina.", fit: "Cintura alta, modelagem reta. Cinto incluso." },
-  { id: 25, name: "Calça Jeans Reta", category: "calcas", price: 279.00, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-calca-jeans.webp", colors: [{ name: "Azul Médio", hex: "#4A6FA5" }, { name: "Azul Escuro", hex: "#2C3E6B" }],
-    sizes: ["38","40","42"], description: "Calça jeans reta de cintura alta com caimento impecável. Essencial no guarda-roupa feminino que combina com tudo.",
-    material: "98% algodão, 2% elastano. Jeans premium lavagem média.", care: "Lavar ao contrário água fria. Secar à sombra.", fit: "Reta cintura alta. Números 38, 40 e 42." },
-  { id: 26, name: "Vestido Vermelho Midi", category: "vestidos", price: 189.00, originalPrice: 299.00, badge: "SALE",
-    image: "assets/lj-vestido-vermelho.webp", colors: [{ name: "Vermelho", hex: "#C0392B" }],
-    sizes: ["P","GG"], description: "Vestido midi vermelho com franzido lateral que valoriza cada curva. Para ocasiões especiais onde você quer ser a protagonista.",
-    material: "95% poliéster, 5% elastano. Malha stretch com franzido.", care: "Ciclo delicado. Não torcer.", fit: "Ajustada com franzido no quadril. Comprimento midi. P e GG." },
-  { id: 27, name: "Regata Tule Preta", category: "blusas", price: 89.00, originalPrice: 139.90, badge: "SALE",
-    image: "assets/lj-regata-preta.webp", colors: [{ name: "Preto", hex: "#1C1414" }, { name: "Branco", hex: "#FAFAFA" }],
-    sizes: ["38","40","42"], description: "Regata preta com sobreposição em tule transparente e alças estruturadas. Sofisticação do dia à noite.",
-    material: "Regata em cetim. Tule 100% poliéster. Alças reguláveis.", care: "Lavar à mão água fria.", fit: "Ajustada, alças reguláveis. Números 38, 40 e 42." },
-  { id: 28, name: "Cropped Floral Rosa", category: "blusas", price: 79.00, originalPrice: 129.90, badge: "SALE",
-    image: "assets/lj-cropped-floral.webp", colors: [{ name: "Rosa Floral", hex: "#E8708A" }, { name: "Branco", hex: "#FAFAFA" }],
-    sizes: ["P","M","G"], description: "Cropped com estampa floral vibrante em rosa e branco. Alegre e cheio de personalidade para dias ensolarados.",
-    material: "100% viscose com estampa digital exclusiva.", care: "Ciclo delicado, separado de roupas escuras.", fit: "Cropped barra reta, decote frontal." },
-  { id: 29, name: "Body One-Shoulder Nude", category: "blusas", price: 199.00, originalPrice: null, badge: "NOVO",
-    image: "assets/lj-body-nude.webp", colors: [{ name: "Nude", hex: "#D4A882" }, { name: "Marrom", hex: "#7A4234" }],
-    sizes: ["P","M","G"], description: "Body one-shoulder nude com drapeado suave e tecido de segunda pele. Elegante e sensual para qualquer saia ou calça.",
-    material: "92% poliamida, 8% elastano. Segunda pele.", care: "Somente à mão água fria.", fit: "Ajustado, one-shoulder, fecho colchetes na entreperna." },
-  { id: 30, name: "Blazer Xadrez", category: "blazers", price: 349.00, originalPrice: null, badge: "NOVO",
-    image: "assets/nrl-blazer-xadrez-1.webp",
-    images: ["assets/nrl-blazer-xadrez-1.webp","assets/nrl-blazer-xadrez-2.webp","assets/nrl-blazer-xadrez-3.webp","assets/nrl-blazer-xadrez-4.webp"],
-    video: "assets/nrl-blazer-xadrez.webm",
-    colors: [{ name: "Xadrez Clássico", hex: "#4A4040" }], sizes: ["P","M","G"],
-    description: "Blazer xadrez estruturado com caimento impecável e estampa clássica que nunca sai de moda. Versátil do casual ao formal com atitude e elegância.",
-    material: "Tecido xadrez de alta qualidade com forro interno. Estrutura de ombro levemente marcada.",
-    care: "Limpeza a seco recomendada. Para lavagem doméstica, ciclo delicado em água fria.",
-    fit: "Modelagem slim com ombros estruturados. Comprimento no quadril. Segue tabela padrão." },
-  { id: 31, name: "Blusa Tule Floral", category: "blusas", price: 119.00, originalPrice: null, badge: "NOVO",
-    image: "assets/nrl-blusa-tule.webp",
-    colors: [{ name: "Natural", hex: "#F5EFE6" }], sizes: ["P","M","G"],
-    description: "Blusa em tule delicado com bordado floral artesanal que traz leveza e romantismo. Uma peça que celebra a feminilidade com suavidade e charme.",
-    material: "100% poliéster em tule de alta gramatura. Bordado artesanal aplicado à mão.",
-    care: "Lavar somente à mão com sabão neutro em água fria. Secar à sombra estendida.",
-    fit: "Modelagem ampla e fluida. Veste folgado, considere um tamanho abaixo se preferir mais ajustado." },
-  { id: 32, name: "Conjunto Crochê", category: "conjuntos", price: 319.00, originalPrice: null, badge: "NOVO",
-    image: "assets/nrl-colete-croche.webp",
-    images: ["assets/nrl-colete-croche.webp","assets/nrl-calca-croche.webp"],
-    colors: [{ name: "Natural", hex: "#D4C5A9" }], sizes: ["P","M","G"],
-    pieceOptions: [
-      { name: "Conjunto Completo", price: 319.00 },
-      { name: "Somente Colete", price: 179.00 },
-      { name: "Somente Calça", price: 189.00 }
-    ],
-    description: "Conjunto em crochê artesanal com colete e calça de cintura alta. Peças que podem ser adquiridas juntas ou separadamente.",
-    material: "Crochê artesanal em fio de algodão 100% natural.",
-    care: "Lavar à mão com sabão neutro em água fria. Secar à sombra deitado. Não torcer.",
-    fit: "Colete modelagem cropped. Calça de cintura alta com caimento fluido." },
-  { id: 33, name: "Conjunto Jeans", category: "conjuntos", price: 259.00, originalPrice: null, badge: "NOVO",
-    image: "assets/nrl-conjunto-jeans-1.webp",
-    images: ["assets/nrl-conjunto-jeans-1.webp"],
-    colors: [{ name: "Azul Médio", hex: "#4A6FA5" }], sizes: ["P","M","G"],
-    pieceOptions: [
-      { name: "Conjunto Completo", price: 259.00 },
-      { name: "Somente Top", price: 119.00 },
-      { name: "Somente Calça Jeans", price: 179.00 }
-    ],
-    description: "Conjunto jeans sofisticado com top e calça de cintura alta. Adquira juntos ou separadamente para criar combinações únicas.",
-    material: "98% algodão, 2% elastano. Denim de alta qualidade.",
-    care: "Lavar ao contrário em ciclo delicado, água fria. Secar à sombra.",
-    fit: "Top ajustado com barra reta. Calça reta de cintura alta. Segue tabela padrão." },
-  { id: 34, name: "Conjunto Tweed", category: "conjuntos", price: 329.00, originalPrice: null, badge: "NOVO",
-    image: "assets/nrl-conjunto-tweed-1.webp",
-    images: ["assets/nrl-conjunto-tweed-1.webp","assets/nrl-conjunto-tweed-2.webp"],
-    colors: [{ name: "Tweed Multicolor", hex: "#8C7E6A" }], sizes: ["P","M","G"],
-    pieceOptions: [
-      { name: "Conjunto Completo", price: 329.00 },
-      { name: "Somente Blazer", price: 199.00 },
-      { name: "Somente Saia", price: 169.00 }
-    ],
-    description: "Conjunto tweed elegante com blazer estruturado e saia midi. As peças se complementam mas também brilham separadas.",
-    material: "Tweed misto com fio de lã e poliéster. Forro interno nas duas peças.",
-    care: "Limpeza a seco recomendada. Guardar em cabide para manter a estrutura.",
-    fit: "Blazer modelagem slim com ombros marcados. Saia midi de cintura alta com forro." },
-  { id: 35, name: "Conjunto Corset + Short", category: "conjuntos", price: 229.00, originalPrice: null, badge: "NOVO",
-    image: "assets/nrl-corset-short.webp",
-    images: ["assets/nrl-corset-short.webp"],
-    colors: [{ name: "Preto", hex: "#1C1414" }], sizes: ["P","M","G"],
-    pieceOptions: [
-      { name: "Conjunto Completo", price: 229.00 },
-      { name: "Somente Corset", price: 149.00 },
-      { name: "Somente Short", price: 99.00 }
-    ],
-    description: "Conjunto corset estruturado com short de cintura alta. Combinação ousada que define a silhueta com atitude. Cada peça funciona perfeitamente sozinha.",
-    material: "Corset em tecido estruturado com barbatanas e forro. Short em tecido premium com cós largo.",
-    care: "Lavar somente à mão com cuidado. Não torcer o corset para preservar a estrutura.",
-    fit: "Corset estruturado que define a cintura. Short de cintura alta modelagem reta." },
-  { id: 36, name: "Macacão Listrado", category: "conjuntos", price: 279.00, originalPrice: null, badge: "NOVO",
-    image: "assets/nrl-macacao-listrado-1.webp",
-    images: ["assets/nrl-macacao-listrado-1.webp","assets/nrl-macacao-listrado-2.webp","assets/nrl-macacao-listrado-3.webp"],
-    colors: [{ name: "Listrado P&B", hex: "#2C2C2C" }], sizes: ["P","M","G"],
-    description: "Macacão listrado com caimento elegante e design moderno. As listras verticais alongam a silhueta e garantem sofisticação em cada movimento.",
-    material: "Viscose premium com elastano. Listras tecidas no próprio fio.",
-    care: "Lavar na máquina em ciclo delicado, água fria. Secar à sombra.",
-    fit: "Modelagem fluida e levemente ampla. Cós marcado. Segue tabela padrão." },
-  { id: 37, name: "Vestido Onça", category: "vestidos", price: 259.00, originalPrice: null, badge: "NOVO",
-    image: "assets/nrl-vestido-onca-1.webp",
-    images: ["assets/nrl-vestido-onca-1.webp","assets/nrl-vestido-onca-2.webp"],
-    colors: [{ name: "Animal Print Onça", hex: "#C4956A" }], sizes: ["P","M","G"],
-    description: "Vestido com estampa animal print onça que é sinônimo de poder e ousadia. Caimento impecável para quem não tem medo de ser notada.",
-    material: "Tecido de alta qualidade com estampa digital exclusiva. Leve elastano.",
-    care: "Lavar em ciclo delicado, água fria. Separar de roupas claras. Secar à sombra.",
-    fit: "Modelagem ajustada com caimento que valoriza as curvas. Comprimento midi." },
-  { id: 38, name: "Vestido Vinho", category: "vestidos", price: 229.00, originalPrice: null, badge: "NOVO",
-    image: "assets/nrl-vestido-vinho-1.webp",
-    images: ["assets/nrl-vestido-vinho-1.webp","assets/nrl-vestido-vinho-2.webp"],
-    colors: [{ name: "Vinho", hex: "#722F37" }], sizes: ["P","M","G"],
-    description: "Vestido vinho com design sofisticado que combina elegância e feminilidade. A cor profunda e o caimento impecável fazem desta peça a escolha perfeita para noites especiais.",
-    material: "Tecido premium com leve brilho acetinado.",
-    care: "Lavar à mão com sabão neutro. Secar à sombra. Passar com ferro morno pelo avesso.",
-    fit: "Modelagem ajustada que valoriza a silhueta. Comprimento midi. Segue tabela padrão." },
-  { id: 99, name: "Produto Teste — R$ 1", category: "Teste", price: 1.00, originalPrice: null, badge: "TESTE",
-    active: false,
-    image: "assets/p-blusa-azul.webp",
-    colors: [{ name: "Rosa", hex: "#D4679A" }], sizes: ["M"],
-    description: "Produto de teste para validar o fluxo completo de pagamento. Valor simbólico de R$ 1,00.",
-    material: "Produto de teste.", care: "Produto de teste.", fit: "Produto de teste." }
-];
+  catalogReady.then(list => {
+    const p = list.find(x => String(x.id) === String(id));
+    /* Peça inexistente ou desativada no painel: volta para o catálogo */
+    if (!p || p.badge === 'TESTE') { location.replace('categoria.html'); return; }
 
-/* ========= UTILS ========= */
-const BRL = n => "R$ " + Number(n).toFixed(2).replace(".", ",");
-const FRETE_FREE_MIN = 299;
+    const fotos = (p.images && p.images.length ? p.images : [p.image]).filter(Boolean);
+    const cat = catOf(p);
+    const pieces = (p.pieceOptions || []).filter(x => x && x.name);
+    const colors = p.colors || [];
+    const st = {
+      piece: pieces[0] || null,
+      color: colors.length === 1 ? colors[0].name : '',
+      size: '',
+    };
+    const sizesAtuais = () => (st.piece && Array.isArray(st.piece.sizes) && st.piece.sizes.length) ? st.piece.sizes : (p.sizes || []);
+    const precoAtual = () => Number(st.piece?.price) || p.price;
+    if (sizesAtuais().length === 1) st.size = sizesAtuais()[0];
 
-/* ========= CART STATE ========= */
-let cartState = JSON.parse(localStorage.getItem('cf_cart') || '[]');
-
-/* ========= FIND PRODUCT =========
-   O produto vem do catálogo. Se o id não estiver aqui, é uma peça cadastrada
-   no painel: nesse caso a página busca no banco antes de desistir. */
-const params = new URLSearchParams(window.location.search);
-const rawId = params.get('id');
-let product = null;
-const numId = parseInt(rawId, 10);
-if (!isNaN(numId)) {
-  product = CATALOG.find(p => p.id === numId);
-}
-/* Peça criada no painel: veio do banco na primeira passagem e ficou guardada
-   aqui para a página se montar já com ela (o resto do script é síncrono). */
-if (!product) {
-  const guardado = sessionStorage.getItem('cf_produto_painel');
-  sessionStorage.removeItem('cf_produto_painel');
-  try {
-    const p = JSON.parse(guardado || 'null');
-    if (p && String(p.id) === String(rawId)) product = p;
-  } catch (e) { /* json inválido: cai na busca abaixo */ }
-}
-
-/* Ainda sem produto: procura no banco uma única vez e recarrega com ele.
-   O contador evita qualquer chance de a página ficar recarregando à toa. */
-if (!product) {
-  const jaTentou = sessionStorage.getItem('cf_produto_busca') === String(rawId);
-  if (jaTentou) {
-    sessionStorage.removeItem('cf_produto_busca');
-    window.location.href = 'index.html';
-  } else {
-    sessionStorage.setItem('cf_produto_busca', String(rawId));
-    (async function () {
-      try {
-        const { data, error } = await sb.from('products')
-          .select('*').eq('id', String(rawId)).eq('status', 'active').maybeSingle();
-        if (error || !data) throw new Error('não encontrado');
-        sessionStorage.setItem('cf_produto_painel', JSON.stringify(CatalogDB.fromRow(data)));
-        sessionStorage.removeItem('cf_produto_busca');
-        window.location.reload();
-      } catch (e) {
-        window.location.href = 'index.html';
-      }
-    })();
-  }
-  /* Objeto vazio só para o script não quebrar enquanto a busca acontece */
-  product = { id: rawId, name: '', category: '', price: 0, colors: [], sizes: [], images: [], image: '' };
-} else {
-  sessionStorage.removeItem('cf_produto_busca');
-}
-
-/* Normalise admin product format */
-if (product && !Array.isArray(product.colors)) {
-  product = { ...product, colors: [{ name: 'Única', hex: '#D4679A' }] };
-} else if (product && product.colors.length > 0 && typeof product.colors[0] === 'string') {
-  product = { ...product, colors: product.colors.map((c, i) => ({ name: 'Cor ' + (i + 1), hex: c })) };
-}
-
-/* ========= STATUS DO PRODUTO (ativo/estoque definidos no painel admin) =========
-   Consulta o Supabase em paralelo ao resto do carregamento da página. Se o
-   produto estiver desativado, redireciona; se estiver sem estoque, desabilita
-   a compra assim que a resposta chega. */
-let productOutOfStock = false;
-function applyStockUI() {
-  if (!productOutOfStock) return;
-  const addBtn = document.getElementById('btn-add-cart');
-  const buyBtn = document.getElementById('btn-buy-now');
-  [addBtn, buyBtn].forEach(function(b) {
-    if (!b) return;
-    b.disabled = true;
-    b.classList.add('is-disabled');
-    b.innerHTML = 'Produto esgotado';
-  });
-  const sizesWrap = document.getElementById('prod-sizes');
-  if (sizesWrap) sizesWrap.querySelectorAll('.prod-size').forEach(function(b) { b.classList.add('unavailable'); });
-
-  /* Aviso grande logo acima dos botões: a cliente entende na hora por que
-     não consegue comprar, em vez de achar que o site travou. */
-  if (!document.getElementById('prod-soldout-note')) {
-    const nota = document.createElement('div');
-    nota.id = 'prod-soldout-note';
-    nota.className = 'prod-soldout-note';
-    nota.innerHTML =
-      '<strong>Produto esgotado</strong>' +
-      '<span>Esta peça acabou no nosso estoque e não pode ser comprada agora. ' +
-      'Chame a gente no WhatsApp para saber quando ela volta.</span>';
-    const ctas = document.querySelector('.prod-detail__ctas');
-    if (ctas && ctas.parentNode) ctas.parentNode.insertBefore(nota, ctas);
-  }
-  document.querySelector('.prod-detail')?.classList.add('is-soldout');
-}
-
-/* "Você também vai amar": tira da vitrine o que foi desativado, marca o que
-   está esgotado e corrige o preço de quem entrou em promoção. */
-function aplicarOverridesNosRelacionados(overrides, promoPrices) {
-  document.querySelectorAll('#related-grid .card').forEach(function (el) {
-    const id = el.dataset.id;
-    const o  = overrides[String(id)];
-    if (o && o.active === false) { el.remove(); return; }
-
-    const alvo = related.find(function (p) { return String(p.id) === String(id); });
-    if (alvo && typeof applyPromoPrice === 'function') {
-      applyPromoPrice(alvo, promoPrices[String(id)]);
-      const agora = el.querySelector('.card__price-now');
-      if (agora) agora.textContent = BRL(alvo.price);
+    /* ---------- Textos ---------- */
+    document.getElementById('p-cat').textContent = catLabel(p);
+    document.getElementById('bc-cat').textContent = cat ? cat.label : 'Catálogo';
+    document.getElementById('bc-cat').href = cat ? 'categoria.html?cat=' + cat.key : 'categoria.html';
+    document.getElementById('bc-name').textContent = p.name;
+    const h1 = document.getElementById('p-name');
+    h1.textContent = p.name;
+    splitWords(h1); h1.classList.add('split');
+    requestAnimationFrame(() => requestAnimationFrame(() => h1.classList.add('is-in')));
+    document.getElementById('p-desc').textContent = p.description || '';
+    if (p.outOfStock) {
+      const s = document.getElementById('p-status');
+      s.textContent = 'Esgotada no momento'; s.classList.add('is-out');
+      document.getElementById('btn-wa-txt').textContent = 'Avise-me quando voltar';
+      document.getElementById('mbar-txt').textContent = 'Avise-me';
+      document.getElementById('btn-add').hidden = true;
     }
 
-    const esgotado = !!(o && o.stock !== undefined && Number(o.stock) <= 0);
-    if (!esgotado) return;
-    if (alvo) alvo.outOfStock = true;
-    el.classList.add('is-soldout');
-    const btn = el.querySelector('.card__add');
-    if (btn) { btn.disabled = true; btn.classList.add('is-disabled'); btn.textContent = 'Sem estoque'; }
-    const media = el.querySelector('.card__media');
-    if (media && !media.querySelector('.card__badge--soldout')) {
-      media.insertAdjacentHTML('afterbegin', '<span class="card__badge card__badge--soldout">Sem estoque</span>');
+    /* ---------- Galeria ---------- */
+    const track = document.getElementById('track');
+    const thumbs = document.getElementById('thumbs');
+    const gdots = document.getElementById('gdots');
+    track.innerHTML = fotos.map((f, i) => `<figure><img src="${esc(f)}" alt="${esc(p.name)}${i ? ' foto ' + (i + 1) : ''}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"></figure>`).join('');
+    if (fotos.length > 1) {
+      thumbs.innerHTML = fotos.map((f, i) => `<button type="button" class="${i ? '' : 'is-active'}" data-i="${i}" aria-label="Ver foto ${i + 1}"><img src="${esc(f)}" alt="" loading="lazy"></button>`).join('');
+      gdots.innerHTML = fotos.map((_, i) => `<span class="${i ? '' : 'is-active'}"></span>`).join('');
     }
-  });
-}
+    let atual = 0;
+    const irPara = i => { track.scrollTo({ left: track.clientWidth * i, behavior: reduceMotion ? 'auto' : 'smooth' }); };
+    thumbs.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b) irPara(+b.dataset.i); });
+    track.addEventListener('scroll', () => {
+      const i = Math.round(track.scrollLeft / track.clientWidth);
+      if (i === atual) return; atual = i;
+      thumbs.querySelectorAll('button').forEach((b, k) => b.classList.toggle('is-active', k === i));
+      gdots.querySelectorAll('span').forEach((d, k) => d.classList.toggle('is-active', k === i));
+    }, { passive: true });
 
-/* Nome, preço, descrição, fotos e tamanhos editados no painel valem sobre
-   o catálogo desta página. Devolve true quando alguma foto mudou. */
-function aplicarEdicaoDoPainel(edit) {
-  if (!edit) return false;
-  const fotosAntes = JSON.stringify(product.images || [product.image]);
-
-  if (edit.name)  product.name  = edit.name;
-  if (edit.price) product.price = edit.price;
-  product.originalPrice = edit.originalPrice > 0 ? edit.originalPrice : null;
-  if (edit.description) product.description = edit.description;
-  if (edit.sizes && edit.sizes.length)  product.sizes  = edit.sizes;
-  if (edit.colors && edit.colors.length && typeof _corParaObjeto === 'function') {
-    product.colors = edit.colors.map(_corParaObjeto);
-  }
-  if (edit.images && edit.images.length) { product.images = edit.images; product.image = edit.images[0]; }
-  else if (edit.image) { product.image = edit.image; product.images = [edit.image]; }
-  if (edit.pieceOptions && edit.pieceOptions.length) product.pieceOptions = edit.pieceOptions;
-
-  /* Textos que já estão na tela */
-  document.getElementById('prod-name').textContent = product.name;
-  document.getElementById('bc-name').textContent   = product.name;
-  document.getElementById('prod-desc').textContent = product.description || '';
-  document.title = product.name + ' | COR & FLOR';
-  mainImg.alt = product.name;
-
-  return JSON.stringify(product.images || [product.image]) !== fotosAntes;
-}
-
-(async function () {
-  try {
-    if (typeof ProductStatus === 'undefined') return;
-    const [overrides, promoPrices, piecesMap, painel] = await Promise.all([
-      ProductStatus.getAll(),
-      typeof PromoPrices   !== 'undefined' ? PromoPrices.getAll()   : {},
-      typeof ProductPieces !== 'undefined' ? ProductPieces.getAll() : {},
-      sb.from('products').select('*').eq('id', String(product.id)).maybeSingle()
-        .then(function (r) { return r.data ? CatalogDB.fromRow(r.data) : null; })
-        .catch(function () { return null; }),
-    ]);
-    const o = overrides[String(product.id)];
-
-    /* Ativo/inativo e estoque: a tabela do painel manda; sem linha lá, vale
-       o product_status antigo. */
-    const active = painel ? painel.status === 'active'
-                 : (o && o.active !== undefined ? o.active : (product.active !== false));
-    if (!active) { window.location.href = 'index.html'; return; }
-
-    productOutOfStock = painel
-      ? Object.values(painel.stock || {}).reduce(function (a, b) { return a + (Number(b) || 0); }, 0) <= 0
-      : !!(o && o.stock !== undefined && Number(o.stock) <= 0);
-
-    const fotosMudaram = aplicarEdicaoDoPainel(painel);
-
-    /* Promoção por último: o preço riscado é o preço cheio do painel */
-    if (typeof applyPromoPrice === 'function') applyPromoPrice(product, promoPrices[String(product.id)]);
-    const pecas = piecesMap[String(product.id)];
-    if (!painel?.pieceOptions?.length && Array.isArray(pecas) && pecas.length) product.pieceOptions = pecas;
-
-    if (fotosMudaram) renderGaleria();
-    renderPieceOptions();   /* redesenha peças, tamanhos e preço */
-    applyStockUI();
-    aplicarOverridesNosRelacionados(overrides, promoPrices);
-    /* O schema Product já foi montado com preço e estoque otimistas; corrige agora */
-    window._atualizarDisponibilidadeSchema?.();
-  } catch (e) { /* falha de rede não deve travar a página */ }
-})();
-
-/* ========= PAGE META =========
-   Title, description, canonical, Open Graph e schema Product são montados aqui
-   porque o produto só é conhecido depois de ler o ?id= da URL.
-   O schema Product é o que dá direito a preço, disponibilidade e foto
-   direto no resultado do Google (rich result) — é o item de SEO que mais
-   rende numa loja. */
-document.title = product.name + ' | COR & FLOR';
-
-(function montarSeoDoProduto() {
-  const URL_BASE  = 'https://coreflor.com.br';
-  const urlAtual  = URL_BASE + '/produto.html?id=' + product.id;
-  const absoluta  = s => (s && s.startsWith('http')) ? s : URL_BASE + '/' + String(s || '').replace(/^\//, '');
-  const fotos     = ((product.images && product.images.length) ? product.images : [product.image]).map(absoluta);
-  const resumo    = (product.description || '')
-    .replace(/\s+/g, ' ').trim().slice(0, 155);
-
-  function meta(attr, chave, valor) {
-    let el = document.head.querySelector(`meta[${attr}="${chave}"]`);
-    if (!el) { el = document.createElement('meta'); el.setAttribute(attr, chave); document.head.appendChild(el); }
-    el.setAttribute('content', valor);
-  }
-
-  document.getElementById('page-title').textContent = product.name + ' | COR & FLOR';
-  meta('name', 'description', resumo);
-  meta('name', 'robots', 'index,follow,max-image-preview:large');
-  meta('property', 'og:type', 'product');
-  meta('property', 'og:site_name', 'COR & FLOR');
-  meta('property', 'og:locale', 'pt_BR');
-  meta('property', 'og:url', urlAtual);
-  meta('property', 'og:title', product.name + ' | COR & FLOR');
-  meta('property', 'og:description', resumo);
-  meta('property', 'og:image', fotos[0]);
-  meta('property', 'product:price:amount', String(product.price));
-  meta('property', 'product:price:currency', 'BRL');
-  meta('name', 'twitter:card', 'summary_large_image');
-  meta('name', 'twitter:title', product.name + ' | COR & FLOR');
-  meta('name', 'twitter:image', fotos[0]);
-
-  let canon = document.head.querySelector('link[rel="canonical"]');
-  if (!canon) { canon = document.createElement('link'); canon.rel = 'canonical'; document.head.appendChild(canon); }
-  canon.href = urlAtual;
-
-  const ld = document.createElement('script');
-  ld.type = 'application/ld+json';
-  ld.id   = 'ld-produto';
-  ld.textContent = JSON.stringify({
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: product.name,
-    description: product.description || resumo,
-    image: fotos,
-    sku: 'CF-' + product.id,
-    category: product.category,
-    material: product.material || undefined,
-    color: (product.colors || []).map(c => c.name || c).join(', ') || undefined,
-    size: (product.sizes || []).join(', ') || undefined,
-    brand: { '@type': 'Brand', name: 'COR & FLOR' },
-    offers: {
-      '@type': 'Offer',
-      url: urlAtual,
-      priceCurrency: 'BRL',
-      price: Number(product.price).toFixed(2),
-      itemCondition: 'https://schema.org/NewCondition',
-      availability: productOutOfStock
-        ? 'https://schema.org/OutOfStock'
-        : 'https://schema.org/InStock',
-      seller: { '@type': 'Organization', name: 'COR & FLOR', url: URL_BASE + '/' },
-    },
-    isPartOf: { '@type': 'WebSite', name: 'COR & FLOR', url: URL_BASE + '/' },
-  });
-  document.head.appendChild(ld);
-
-  /* Migalha de pão estruturada (Início › Categoria › Produto) */
-  const bc = document.createElement('script');
-  bc.type = 'application/ld+json';
-  bc.textContent = JSON.stringify({
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Início', item: URL_BASE + '/' },
-      { '@type': 'ListItem', position: 2, name: product.category },
-      { '@type': 'ListItem', position: 3, name: product.name },
-    ],
-  });
-  document.head.appendChild(bc);
-
-  /* Se o estoque chegar depois (consulta ao painel), corrige a disponibilidade */
-  window._atualizarDisponibilidadeSchema = function () {
-    try {
-      const dados = JSON.parse(ld.textContent);
-      dados.offers.availability = productOutOfStock
-        ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock';
-      dados.offers.price = Number(product.price).toFixed(2); /* pode ter entrado promoção */
-      ld.textContent = JSON.stringify(dados);
-    } catch (e) { /* schema é opcional, nunca pode quebrar a página */ }
-  };
-})();
-
-/* ========= BREADCRUMB ========= */
-document.getElementById('bc-cat').textContent = product.category;
-document.getElementById('bc-name').textContent = product.name;
-
-/* ========= BADGE ========= */
-if (product.badge) {
-  const badgeClass = product.badge === 'SALE' ? '' : product.badge === 'EXCLUSIVO' ? 'prod-detail__badge--exclusive' : 'prod-detail__badge--novo';
-  document.getElementById('prod-badge-wrap').innerHTML = '<span class="prod-detail__badge ' + badgeClass + '">' + product.badge + '</span>';
-}
-
-/* ========= CATEGORY & NAME ========= */
-document.getElementById('prod-cat').textContent = product.category;
-document.getElementById('prod-name').textContent = product.name;
-
-/* ========= PRICE =========
-   O preço mostrado é o da peça escolhida (quando o conjunto é vendido
-   separado) ou o do produto — que pode ter promoção vinda do painel. */
-const wasEl = document.getElementById('prod-price-was');
-
-function precoAtual() {
-  return (selectedPiece && selectedPiece.price) ? Number(selectedPiece.price) : Number(product.price);
-}
-
-function atualizarPrecoExibido() {
-  const preco = precoAtual();
-  document.getElementById('prod-price-now').textContent = BRL(preco);
-  document.getElementById('prod-installments').innerHTML =
-    'ou <strong>10× de ' + BRL(preco / 10) + '</strong> sem juros';
-
-  /* Preço cheio riscado: só faz sentido no produto inteiro, não numa peça avulsa */
-  const cheio = selectedPiece ? null : product.originalPrice;
-  if (cheio) { wasEl.textContent = BRL(cheio); wasEl.style.display = ''; }
-  else       { wasEl.style.display = 'none'; }
-
-  const pieceLabel = document.getElementById('piece-label');
-  if (pieceLabel && selectedPiece) pieceLabel.textContent = selectedPiece.name;
-}
-
-/* ========= IMAGE + VÍDEO GALLERY ========= */
-const mainImg   = document.getElementById('prod-main-img');
-const mainVideo = document.getElementById('prod-main-video');
-const thumbsEl  = document.getElementById('prod-thumbs');
-
-mainImg.alt = product.name;
-
-/* Lista de mídias: imagens + vídeo opcional. Fica em função porque as fotos
-   podem ser trocadas no painel e chegarem depois. */
-let mediaList = [];
-function montarMediaList() {
-  const rawImages = (product.images && product.images.length > 0) ? product.images : [product.image];
-  mediaList = rawImages.filter(Boolean).map(function(src) { return { type: 'image', src: src }; });
-  if (product.video) {
-    mediaList.push({ type: 'video', src: product.video, poster: rawImages[0] });
-  }
-  if (!mediaList.length) mediaList = [{ type: 'image', src: '' }];
-}
-montarMediaList();
-
-function showMedia(media, thumbDiv) {
-  thumbsEl.querySelectorAll('.prod-thumb').forEach(function(t) { t.classList.remove('active'); });
-  if (thumbDiv) thumbDiv.classList.add('active');
-
-  if (media.type === 'video') {
-    mainVideo.src = media.src;
-    mainVideo.poster = media.poster || '';
-    mainImg.style.display = 'none';
-    mainVideo.style.display = 'block';
-    mainVideo.play().catch(function() {});
-  } else {
-    mainVideo.pause();
-    mainVideo.style.display = 'none';
-    mainImg.style.display = '';
-    mainImg.src = media.src;
-  }
-}
-
-function renderGaleria() {
-  montarMediaList();
-  thumbsEl.innerHTML = '';
-  showMedia(mediaList[0], null);
-
-  mediaList.forEach(function(media, i) {
-    const div = document.createElement('div');
-    div.className = 'prod-thumb' + (i === 0 ? ' active' : '');
-
-    if (media.type === 'video') {
-      div.className += ' prod-thumb--video';
-      const img = document.createElement('img');
-      img.src = media.poster || '';
-      img.alt = 'Vídeo';
-      const icon = document.createElement('span');
-      icon.className = 'prod-thumb-play';
-      icon.innerHTML = '&#9654;';
-      div.appendChild(img);
-      div.appendChild(icon);
-    } else {
-      const img = document.createElement('img');
-      img.src = media.src;
-      img.alt = product.name;
-      div.appendChild(img);
-    }
-
-    div.addEventListener('click', function() { showMedia(media, div); });
-    thumbsEl.appendChild(div);
-  });
-}
-renderGaleria();
-
-/* ========= OPÇÕES DE PEÇAS (conjuntos vendidos separadamente) =========
-   As peças podem vir do catálogo ou do painel (site_settings.product_pieces),
-   e cada uma tem preço e tamanhos próprios. Por isso a montagem fica numa
-   função: quando a resposta do painel chega, é só redesenhar. */
-let selectedPiece = null;
-const pieceOptWrap = document.getElementById('piece-opt-wrap');
-
-function tamanhosDaEscolha() {
-  if (selectedPiece && selectedPiece.sizes && selectedPiece.sizes.length) return selectedPiece.sizes;
-  return product.sizes || [];
-}
-
-function renderPieceOptions() {
-  pieceOptWrap.innerHTML = '';
-  const opts = (product.pieceOptions || []).filter(function(o) { return o && o.name && o.price > 0; });
-  selectedPiece = opts.length ? opts[0] : null;
-
-  if (opts.length) {
-    const optDiv = document.createElement('div');
-    optDiv.className = 'prod-detail__opt';
-    optDiv.innerHTML =
-      '<div class="prod-detail__opt-label">O que deseja adicionar: <strong id="piece-label">' + selectedPiece.name + '</strong></div>' +
-      '<div class="prod-detail__pieces" id="prod-pieces"></div>';
-    pieceOptWrap.appendChild(optDiv);
-
-    const piecesEl = document.getElementById('prod-pieces');
-    opts.forEach(function(opt, i) {
-      const btn = document.createElement('button');
-      btn.className = 'prod-piece' + (i === 0 ? ' active' : '');
-      btn.innerHTML = '<span class="prod-piece__name">' + opt.name + '</span>' +
-                      '<span class="prod-piece__price">' + BRL(opt.price) + '</span>';
-      btn.addEventListener('click', function() {
-        piecesEl.querySelectorAll('.prod-piece').forEach(function(b) { b.classList.remove('active'); });
-        btn.classList.add('active');
-        selectedPiece = opt;
-        atualizarPrecoExibido();
-        renderSizes(tamanhosDaEscolha()); /* cada peça tem os tamanhos dela */
+    /* Zoom que acompanha o mouse (desktop) */
+    if (matchMedia('(hover: hover)').matches) {
+      track.addEventListener('mousemove', e => {
+        const img = e.target.closest('img'); if (!img) return;
+        const r = img.getBoundingClientRect();
+        img.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
+        img.style.transform = 'scale(1.6)';
       });
-      piecesEl.appendChild(btn);
-    });
-  }
-
-  renderSizes(tamanhosDaEscolha());
-  atualizarPrecoExibido();
-}
-
-/* ========= COLORS ========= */
-const colorsEl = document.getElementById('prod-colors');
-const colorLabel = document.getElementById('color-label');
-let selectedColor = null;
-
-(product.colors || []).forEach(function(c, i) {
-  const btn = document.createElement('button');
-  btn.className = 'prod-color' + (i === 0 ? ' active' : '');
-  btn.style.background = c.hex;
-  btn.title = c.name;
-  btn.setAttribute('aria-label', c.name);
-  if (i === 0) {
-    colorLabel.textContent = c.name;
-    selectedColor = c;
-  }
-  btn.addEventListener('click', function() {
-    colorsEl.querySelectorAll('.prod-color').forEach(function(b) { b.classList.remove('active'); });
-    btn.classList.add('active');
-    colorLabel.textContent = c.name;
-    selectedColor = c;
-  });
-  colorsEl.appendChild(btn);
-});
-
-/* ========= SIZES ========= */
-const sizesEl = document.getElementById('prod-sizes');
-const sizeLabel = document.getElementById('size-label');
-let selectedSize = null;
-
-function renderSizes(sizes) {
-  sizesEl.innerHTML = '';
-  selectedSize = null;
-  sizeLabel.textContent = '';
-
-  (sizes || []).forEach(function(sz) {
-    const btn = document.createElement('button');
-    btn.className = 'prod-size';
-    btn.textContent = sz;
-    if (productOutOfStock) btn.classList.add('unavailable');
-    btn.addEventListener('click', function() {
-      sizesEl.querySelectorAll('.prod-size').forEach(function(b) { b.classList.remove('active'); });
-      btn.classList.add('active');
-      sizeLabel.textContent = sz;
-      selectedSize = sz;
-    });
-    sizesEl.appendChild(btn);
-  });
-}
-
-/* Monta peças e tamanhos com o que já se sabe do catálogo. Se o painel
-   tiver peças ou promoção cadastradas, isso é redesenhado quando chegar. */
-renderPieceOptions();
-
-/* ========= ACCORDION CONTENT ========= */
-document.getElementById('acc-material').textContent = product.material || 'Informação não disponível.';
-document.getElementById('acc-care').textContent = product.care || 'Consulte a etiqueta.';
-document.getElementById('acc-fit').textContent = product.fit || 'Consulte o guia de tamanhos.';
-
-/* ========= DESCRIPTION ========= */
-document.getElementById('prod-desc').textContent = product.description || '';
-
-/* ========= QUANTITY ========= */
-let qty = 1;
-document.getElementById('qty-minus').addEventListener('click', function() {
-  if (qty > 1) { qty--; document.getElementById('qty-val').textContent = qty; }
-});
-document.getElementById('qty-plus').addEventListener('click', function() {
-  qty++;
-  document.getElementById('qty-val').textContent = qty;
-});
-
-/* ========= FAVORITE ========= */
-let isFav = false;
-document.getElementById('btn-fav').addEventListener('click', function() {
-  isFav = !isFav;
-  document.getElementById('btn-fav').classList.toggle('active', isFav);
-  document.getElementById('fav-icon').setAttribute('href', isFav ? '#i-heart-fill' : '#i-heart');
-  toast(isFav ? '✿ Adicionado aos favoritos' : 'Removido dos favoritos');
-});
-
-/* ========= ADD TO CART ========= */
-document.getElementById('btn-add-cart').addEventListener('click', function() {
-  if (productOutOfStock) { toast('Produto esgotado — não dá para comprar agora'); return; }
-  if (!selectedSize && tamanhosDaEscolha().length > 0) {
-    sizeLabel.style.color = '#dc2626';
-    setTimeout(function() { sizeLabel.style.color = ''; }, 1500);
-    toast('⚠️ Selecione um tamanho');
-    return;
-  }
-  addToCart(product, selectedSize || 'Único', selectedColor ? selectedColor.name : '', qty);
-});
-
-/* ========= BUY NOW ========= */
-document.getElementById('btn-buy-now').addEventListener('click', function() {
-  if (productOutOfStock) { toast('Produto esgotado — não dá para comprar agora'); return; }
-  if (!selectedSize && tamanhosDaEscolha().length > 0) {
-    toast('⚠️ Selecione um tamanho');
-    return;
-  }
-  addToCart(product, selectedSize || 'Único', selectedColor ? selectedColor.name : '', qty);
-  openCart();
-});
-
-function addToCart(prod, size, color, amount) {
-  const isMainProduct = (String(prod.id) === String(product.id));
-  const pieceName  = (isMainProduct && selectedPiece) ? selectedPiece.name : null;
-  const piecePrice = (isMainProduct && selectedPiece) ? selectedPiece.price : null;
-  const cartKey    = String(prod.id) + (pieceName ? '__' + pieceName : '');
-
-  const existing = cartState.find(function(x) { return x.cartKey === cartKey && x.size === size; });
-  if (existing) {
-    existing.qty += amount;
-  } else {
-    cartState.push({ id: prod.id, cartKey: cartKey, qty: amount, size: size, color: color, pieceName: pieceName, piecePrice: piecePrice });
-  }
-  localStorage.setItem('cf_cart', JSON.stringify(cartState));
-  renderCart();
-  const label = pieceName ? pieceName + ' — ' + prod.name : prod.name;
-  toast('✿ ' + label + ' entrou no seu jardim');
-  const ic = document.getElementById('open-cart');
-  ic.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.2)' }, { transform: 'scale(1)' }], { duration: 400, easing: 'ease' });
-}
-
-/* ========= RELATED PRODUCTS ========= */
-const related = CATALOG.filter(function(p) { return p.id !== product.id && p.active !== false; }).slice(0, 4);
-const relGrid = document.getElementById('related-grid');
-related.forEach(function(p) {
-  const was = p.originalPrice ? '<span class="card__price-was">' + BRL(p.originalPrice) + '</span>' : '';
-  const badgeCls = p.badge === 'SALE' ? 'card__badge--sale' : p.badge === 'EXCLUSIVO' ? 'card__badge--exclusive' : '';
-  const badge = p.badge ? '<span class="card__badge ' + badgeCls + '">' + p.badge + '</span>' : '';
-  const swatches = (p.colors || []).map(function(c) { return '<span class="card__sw" style="background:' + (c.hex || c) + '"></span>'; }).join('');
-  const el = document.createElement('article');
-  el.className = 'card reveal';
-  el.dataset.id = p.id;   /* usado para marcar esgotado/promoção quando o painel responde */
-  el.innerHTML = '<div class="card__media">' +
-    badge +
-    '<button class="card__fav" aria-label="Favoritar ' + p.name + '"><svg width="18" height="18"><use href="#i-heart"/></svg></button>' +
-    '<img src="' + p.image + '" alt="' + p.name + '" loading="lazy"/>' +
-    '<button class="card__add" data-add="' + p.id + '"><svg width="14" height="14"><use href="#i-bag"/></svg> Adicionar</button>' +
-    '</div>' +
-    '<div class="card__body">' +
-    '<span class="card__cat">' + p.category + '</span>' +
-    '<h3 class="card__name"><a href="produto.html?id=' + p.id + '" style="color:inherit">' + p.name + '</a></h3>' +
-    '<div class="card__price"><span class="card__price-now">' + BRL(p.price) + '</span>' + was + '</div>' +
-    '<div class="card__colors">' + swatches + '</div>' +
-    '</div>';
-
-  el.querySelector('[data-add]').addEventListener('click', function(e) {
-    e.stopPropagation();
-    if (p.outOfStock) { toast('Produto esgotado — não dá para comprar agora'); return; }
-    addToCart(p, p.sizes[0] || 'Único', '', 1);
-  });
-  el.querySelector('.card__media').addEventListener('click', function(ev) {
-    if (!ev.target.closest('button')) window.location.href = 'produto.html?id=' + p.id;
-  });
-  el.querySelector('.card__fav').addEventListener('click', function(e) {
-    e.stopPropagation();
-    e.currentTarget.classList.toggle('is-on');
-    const sv = e.currentTarget.querySelector('use');
-    sv.setAttribute('href', e.currentTarget.classList.contains('is-on') ? '#i-heart-fill' : '#i-heart');
-  });
-  relGrid.appendChild(el);
-});
-
-/* ========= ACCORDION ========= */
-function toggleAcc(btn) {
-  const body = btn.nextElementSibling;
-  const isOpen = body.classList.contains('open');
-  document.querySelectorAll('.prod-acc-body').forEach(function(b) { b.classList.remove('open'); });
-  document.querySelectorAll('.prod-acc-btn').forEach(function(b) { b.classList.remove('open'); });
-  if (!isOpen) {
-    body.classList.add('open');
-    btn.classList.add('open');
-  }
-}
-
-/* ========= SIZE GUIDE ========= */
-function openSizeGuide() {
-  document.getElementById('sg-modal').style.display = 'block';
-  document.getElementById('sg-veil').classList.add('is-open');
-}
-function closeSizeGuide() {
-  document.getElementById('sg-modal').style.display = 'none';
-  document.getElementById('sg-veil').classList.remove('is-open');
-}
-document.getElementById('sg-veil').addEventListener('click', closeSizeGuide);
-
-/* ========= CART RENDER ========= */
-const cartEl      = document.getElementById('cart');
-const cartVeil    = document.getElementById('cart-veil');
-const cartList    = document.getElementById('cart-list');
-const cartCount   = document.getElementById('cart-count');
-const cartHeadCount = document.getElementById('cart-head-count');
-const cartSubtotal  = document.getElementById('cart-subtotal');
-const cartTotal     = document.getElementById('cart-total');
-const cartBanner    = document.querySelector('.cart__banner');
-
-function findProduct(id) {
-  return CATALOG.find(function(x) { return x.id === id || String(x.id) === String(id); }) ||
-         adminProds.find(function(x) { return String(x.id) === String(id); });
-}
-
-function renderCart() {
-  localStorage.setItem('cf_cart', JSON.stringify(cartState));
-  cartList.innerHTML = '';
-  let subtotal = 0;
-  let count = 0;
-
-  cartState.forEach(function(it, idx) {
-    const p = findProduct(it.id);
-    if (!p) return;
-    const unitPrice = it.piecePrice != null ? it.piecePrice : p.price;
-    const itemName  = it.pieceName ? it.pieceName + ' — ' + p.name : p.name;
-    subtotal += unitPrice * it.qty;
-    count += it.qty;
-
-    const li = document.createElement('li');
-    li.className = 'cart__item' + (p.outOfStock ? ' is-soldout' : '');
-    li.innerHTML =
-      '<div class="cart__item-img">' +
-        '<button class="cart__item-img-x" data-remove="' + idx + '" aria-label="Remover">×</button>' +
-        '<img src="' + p.image + '" alt="' + p.name + '"/>' +
-      '</div>' +
-      '<div class="cart__item-body">' +
-        '<h4 class="cart__item-name">' + itemName + '</h4>' +
-        '<span class="cart__item-size">Tamanho ' + it.size + '</span>' +
-        (p.outOfStock ? '<span class="cart__item-soldout">Esgotado — remova para finalizar</span>' : '') +
-        '<div class="cart__qty">' +
-          '<button data-q="-1" data-i="' + idx + '" aria-label="Diminuir"><svg width="14" height="14"><use href="#i-minus"/></svg></button>' +
-          '<span>' + it.qty + '</span>' +
-          '<button data-q="1" data-i="' + idx + '" aria-label="Aumentar"><svg width="14" height="14"><use href="#i-plus"/></svg></button>' +
-        '</div>' +
-      '</div>' +
-      '<div class="cart__item-price">' + BRL(unitPrice * it.qty) + '</div>';
-    cartList.appendChild(li);
-  });
-
-  if (cartState.length === 0) {
-    cartList.innerHTML = '<li style="text-align:center;padding:60px 20px;color:var(--warm-gray);font-family:var(--serif);font-style:italic;">Seu jardim está vazio. ✿<br><span style="font-size:13px;font-family:var(--sans);font-style:normal;">Adicione peças que façam você florescer.</span></li>';
-  }
-
-  cartCount.textContent = count;
-  cartHeadCount.textContent = '(' + count + ')';
-  cartSubtotal.textContent = BRL(subtotal);
-  cartTotal.textContent = BRL(subtotal);
-
-  const missing = Math.max(0, FRETE_FREE_MIN - subtotal);
-  cartBanner.innerHTML = missing > 0
-    ? '<span>✿</span> Falta <strong>' + BRL(missing) + '</strong> para frete grátis!'
-    : '<span>✿</span> <strong>Você ganhou frete grátis!</strong> 💌';
-}
-renderCart();
-
-cartList.addEventListener('click', function(e) {
-  const q = e.target.closest('[data-q]');
-  if (q) {
-    const i = parseInt(q.dataset.i, 10);
-    const d = parseInt(q.dataset.q, 10);
-    cartState[i].qty = Math.max(0, cartState[i].qty + d);
-    if (cartState[i].qty === 0) cartState.splice(i, 1);
-    renderCart();
-    return;
-  }
-  const r = e.target.closest('[data-remove]');
-  if (r) {
-    cartState.splice(parseInt(r.dataset.remove, 10), 1);
-    renderCart();
-  }
-});
-
-/* ========= CART OPEN/CLOSE ========= */
-document.getElementById('open-cart').addEventListener('click', openCart);
-document.getElementById('close-cart').addEventListener('click', closeCart);
-document.getElementById('cart-continue').addEventListener('click', closeCart);
-cartVeil.addEventListener('click', closeCart);
-
-/* ========= FINALIZAR COMPRA → CHECKOUT ========= */
-document.querySelector('.cart__cta').addEventListener('click', function() {
-  if (!cartState.length) { toast('Seu carrinho está vazio ✿'); return; }
-  /* Peça esgotada não passa para o checkout */
-  const esgotada = cartState.find(function(it) {
-    const p = findProduct(it.id);
-    return p && p.outOfStock;
-  });
-  if (esgotada) {
-    const p = findProduct(esgotada.id);
-    toast((p ? p.name : 'Uma peça') + ' está esgotada — remova do carrinho para continuar');
-    return;
-  }
-  window.location.href = 'checkout.html';
-});
-
-function openCart() {
-  cartEl.classList.add('is-open');
-  cartVeil.classList.add('is-open');
-  cartEl.setAttribute('aria-hidden', 'false');
-  document.body.style.overflow = 'hidden';
-}
-function closeCart() {
-  cartEl.classList.remove('is-open');
-  cartVeil.classList.remove('is-open');
-  cartEl.setAttribute('aria-hidden', 'true');
-  document.body.style.overflow = '';
-}
-
-/* ========= TOAST ========= */
-const toastEl = document.getElementById('toast');
-let toastT;
-function toast(msg) {
-  toastEl.textContent = msg;
-  toastEl.classList.add('is-show');
-  clearTimeout(toastT);
-  toastT = setTimeout(function() { toastEl.classList.remove('is-show'); }, 2600);
-}
-
-/* ========= NAVBAR SCROLL ========= */
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', function() {
-  nav.classList.toggle('is-scrolled', window.scrollY > 40);
-}, { passive: true });
-
-/* ========= MOBILE MENU ========= */
-const burger = document.getElementById('burger');
-const mmenu  = document.getElementById('mmenu');
-const mclose = document.getElementById('mmenu-close');
-burger.addEventListener('click', function() {
-  mmenu.classList.add('is-open');
-  mmenu.setAttribute('aria-hidden', 'false');
-});
-mclose.addEventListener('click', function() {
-  mmenu.classList.remove('is-open');
-  mmenu.setAttribute('aria-hidden', 'true');
-});
-mmenu.querySelectorAll('a').forEach(function(a) {
-  a.addEventListener('click', function() {
-    mmenu.classList.remove('is-open');
-    mmenu.setAttribute('aria-hidden', 'true');
-  });
-});
-
-/* ========= INTERSECTION OBSERVER REVEALS ========= */
-const io = new IntersectionObserver(function(entries) {
-  entries.forEach(function(en) {
-    if (en.isIntersecting) {
-      en.target.classList.add('is-in');
-      io.unobserve(en.target);
+      track.addEventListener('mouseleave', () => track.querySelectorAll('img').forEach(i => { i.style.transform = ''; }));
     }
-  });
-}, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-document.querySelectorAll('.reveal').forEach(function(el) { io.observe(el); });
 
-/* ========= CALCULADORA DE FRETE ========= */
-(function() {
-  var inp = document.getElementById('freight-cep-input');
-  if (!inp) return;
-  inp.addEventListener('input', function(e) {
-    e.target.value = e.target.value.replace(/\D/g,'').replace(/^(\d{5})(\d)/,'$1-$2').slice(0,9);
-  });
-  inp.addEventListener('keydown', function(e) { if (e.key === 'Enter') calcProdFreight(); });
-})();
+    /* Lightbox: ESC fecha, setas navegam */
+    const lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img');
+    let li = 0;
+    const lbShow = i => { li = (i + fotos.length) % fotos.length; lbImg.src = fotos[li]; lbImg.alt = p.name; document.getElementById('lb-count').textContent = fotos.length > 1 ? `${li + 1} / ${fotos.length}` : ''; };
+    const lbOpen = () => { lbShow(atual); lb.classList.add('is-open'); document.body.classList.add('is-locked'); };
+    const lbClose = () => { lb.classList.remove('is-open'); document.body.classList.remove('is-locked'); };
+    document.getElementById('zoom').addEventListener('click', e => { e.stopPropagation(); lbOpen(); });
+    track.addEventListener('click', lbOpen);
+    document.getElementById('lb-close').addEventListener('click', lbClose);
+    document.getElementById('lb-prev').addEventListener('click', e => { e.stopPropagation(); lbShow(li - 1); });
+    document.getElementById('lb-next').addEventListener('click', e => { e.stopPropagation(); lbShow(li + 1); });
+    lb.addEventListener('click', e => { if (e.target === lb) lbClose(); });
+    document.getElementById('lb-prev').hidden = document.getElementById('lb-next').hidden = fotos.length < 2;
+    addEventListener('keydown', e => {
+      if (!lb.classList.contains('is-open')) return;
+      if (e.key === 'Escape') lbClose();
+      if (e.key === 'ArrowLeft') lbShow(li - 1);
+      if (e.key === 'ArrowRight') lbShow(li + 1);
+    });
 
-async function calcProdFreight() {
-  var inp    = document.getElementById('freight-cep-input');
-  var result = document.getElementById('freight-result');
-  var cep    = inp.value.replace(/\D/g,'');
+    /* ---------- Opções ---------- */
+    const chipsPiece = document.getElementById('chips-piece');
+    const chipsColor = document.getElementById('chips-color');
+    const chipsSize  = document.getElementById('chips-size');
 
-  if (cep.length !== 8) {
-    result.innerHTML = '<p class="freight-err">Digite um CEP válido (8 dígitos).</p>';
-    return;
-  }
+    function renderOpcoes() {
+      if (pieces.length) {
+        document.getElementById('opt-piece').hidden = false;
+        chipsPiece.innerHTML = pieces.map((x, i) => `<button type="button" class="chip chip--piece${st.piece === x ? ' is-on' : ''}" data-piece="${i}">${esc(x.name)}<small>${BRL(x.price || p.price)}</small></button>`).join('');
+        document.getElementById('lbl-piece').textContent = st.piece ? st.piece.name : '';
+      }
+      if (colors.length) {
+        document.getElementById('opt-color').hidden = false;
+        chipsColor.innerHTML = colors.map((c, i) => `<button type="button" class="chip color-chip${st.color === c.name ? ' is-on' : ''}" data-color="${i}" aria-label="${esc(c.name)}" title="${esc(c.name)}"><span style="background:${esc(c.hex || c)}"></span></button>`).join('');
+        document.getElementById('lbl-color').textContent = st.color || (colors.length > 1 ? 'Escolha uma cor' : '');
+      }
+      const sizes = sizesAtuais();
+      if (sizes.length) {
+        document.getElementById('opt-size').hidden = false;
+        if (st.size && !sizes.includes(st.size)) st.size = '';
+        chipsSize.innerHTML = sizes.map(s => `<button type="button" class="chip${st.size === s ? ' is-on' : ''}" data-size="${esc(s)}">${esc(s)}</button>`).join('');
+        document.getElementById('lbl-size').textContent = st.size || 'Escolha um tamanho';
+      } else document.getElementById('opt-size').hidden = true;
 
-  result.innerHTML = '<p class="freight-loading">⏳ Calculando frete…</p>';
-
-  try {
-    var r = await fetch('/api/freight?cep=' + cep);
-    var d = await r.json();
-
-    if (d.error) { result.innerHTML = '<p class="freight-err">CEP não encontrado.</p>'; return; }
-
-    var prodPrice = precoAtual();   /* peça escolhida ou preço com promoção */
-    var threshold = d.free_above || 299;
-    var isFree    = prodPrice >= threshold;
-
-    if (isFree) {
-      result.innerHTML = '<p class="freight-free-msg">🎁 Frete grátis para ' + d.city + ' / ' + d.uf + '!</p>';
-    } else {
-      var missing = 'R$ ' + (threshold - prodPrice).toFixed(2).replace('.', ',');
-      result.innerHTML =
-        '<div class="freight-opt-row"><span class="freight-opt-name">PAC</span><span class="freight-opt-days">Até ' + d.pac.days + ' dias úteis</span><span class="freight-opt-price">' + BRL(d.pac.price) + '</span></div>' +
-        '<div class="freight-opt-row"><span class="freight-opt-name">SEDEX</span><span class="freight-opt-days">Até ' + d.sedex.days + ' dias úteis</span><span class="freight-opt-price">' + BRL(d.sedex.price) + '</span></div>' +
-        '<p class="freight-tip">💡 Adicione mais ' + missing + ' em compras para ganhar frete grátis.</p>';
+      const off = p.originalPrice && p.originalPrice > p.price && !pieces.length ? Math.round((1 - p.price / p.originalPrice) * 100) : 0;
+      document.getElementById('p-price').innerHTML =
+        `<span class="price__now">${BRL(precoAtual())}</span>` +
+        (off ? `<span class="price__was">${BRL(p.originalPrice)}</span><span class="price__off">-${off}%</span>` : '');
+      document.getElementById('mbar-price').textContent = BRL(precoAtual());
+      atualizarLinks();
     }
-  } catch(err) {
-    result.innerHTML = '<p class="freight-err">Erro ao calcular. Tente novamente.</p>';
-    console.error('[calcProdFreight]', err);
-  }
-}
 
-/* ========= AVALIAÇÕES FICTÍCIAS ========= */
-(function renderReviews() {
-  var NAMES = [
-    'Ana Clara Silva','Beatriz Santos','Camila Oliveira','Daniela Costa','Eduarda Souza',
-    'Fernanda Lima','Gabriela Carvalho','Helena Mendes','Isabela Rodrigues','Juliana Ferreira',
-    'Karine Alves','Larissa Martins','Mariana Ribeiro','Natália Pereira','Olivia Gomes',
-    'Patrícia Nascimento','Rafaela Cardoso','Sabrina Teixeira','Tatiana Moreira','Valentina Nunes',
-    'Vanessa Araújo','Yasmin Barros','Adriana Melo','Bárbara Cunha','Carolina Freitas',
-    'Diana Lopes','Elisa Monteiro','Fabiana Rocha','Giovanna Pinto','Heloísa Azevedo',
-    'Ingrid Correia','Jéssica Cavalcante','Késsia Vieira','Lívia Campos','Melissa Fonseca',
-    'Nathalia Brandão','Paloma Ramos','Renata Dias','Sofia Borges','Thaís Macedo',
-    'Amanda Nogueira','Brenda Reis','Cecília Castro','Débora Andrade','Evelyn Moura',
-    'Flávia Cardoso','Graziela Sousa','Hannah Peixoto','Isadora Leite','Joyce Fernandes',
-    'Katia Domingues','Letícia Vasconcelos','Maíra Prado','Nicole Siqueira','Paola Queiroz',
-    'Roberta Lacerda','Silvana Bezerra','Talita Muniz','Ursula Tavares','Viviane Esteves'
-  ];
-  var COMMENTS = [
-    'Chegou rápido e o tamanho ficou certinho. Fiquei satisfeita com a compra!',
-    'O M serviu perfeitamente. Tecido confortável e de boa qualidade, recomendo.',
-    'Ótima experiência. Produto igual às fotos e entrega dentro do prazo.',
-    'Primeira compra aqui e gostei muito. Acabamento bem cuidado e chegou rápido.',
-    'Comprei o P e ficou exatamente como eu queria. Em breve peço mais uma cor.',
-    'Qualidade boa, tecido macio. Já lavei uma vez e não deformou. Voltarei a comprar.',
-    'Gostei bastante. Tecido gostoso e o caimento ficou bem no meu corpo.',
-    'Chegou antes do prazo e em ótimo estado. Valeu muito a compra.',
-    'Estava em dúvida no tamanho, pedi o G e serviu certinho. Boa qualidade.',
-    'Produto bem feito, acabamento caprichado. Fiquei muito satisfeita.',
-    'Bom custo-benefício. Confortável para o dia a dia e o caimento é bom.',
-    'Já é a segunda vez que compro aqui. Sempre chega rápido e o produto é de qualidade.',
-    'Usei uma vez e adorei como ficou. Já estou olhando outros modelos para pedir.',
-    'Comprei para uma ocasião especial e ficou lindo. Recebi vários elogios.',
-    'Entrega super rápida, produto bem embalado. O tamanho veio certo.',
-    'Boa qualidade pelo preço. O tecido não amassa fácil. Recomendo para quem estiver em dúvida.',
-    'Caimento igual ao que eu vi nas fotos. Fiquei bem satisfeita com a compra.',
-    'Chegou rápido e bem embalado. Peça bonita com acabamento ótimo.',
-    'Bom produto, boa experiência de compra. Com certeza vou pedir de novo.',
-    'Não esperava qualidade tão boa pelo preço. Recomendo!',
-    'Veio certinho e o tamanho ficou perfeito. Vou indicar para as amigas.',
-    'Ótimo custo-benefício. Qualidade acima do esperado e entrega rápida.',
-    'Produto bonito e bem acabado. Pretendo comprar mais peças em breve.',
-    'Foi minha primeira compra e não me arrependi. Chegou no prazo e ficou lindo.',
-    'Tecido levinho e confortável. Ótimo para o calor de Brasília. Gostei bastante!',
-    'Comprei para usar no trabalho e ficou ótimo. Elegante e confortável ao mesmo tempo.',
-    'Chegou antes do prazo. Produto igual à foto. Muito satisfeita!',
-    'Fácil de lavar e não deforma. Já usei algumas vezes e continua bonita.',
-    'Acabamento muito bom. O preço é justo pelo que entrega.',
-    'Comprei sem ver pessoalmente e não me arrependi. Ficou bem no meu corpo.',
-    'Produto de qualidade e entrega tranquila. Vou fazer outro pedido em breve.',
-    'Ótima peça para o dia a dia. Confortável, bonita e o tamanho veio certinho.',
-    'Mais bonito pessoalmente do que na foto. Fiquei bem impressionada.',
-    'Já usei três vezes e nada deformou nem desbotou. Ótima qualidade.',
-    'Chegou no prazo. Fiquei satisfeita com a compra. Voltarei!',
-    'Tecido leve e não transparece. Muito satisfeita com a escolha.',
-    'Boa peça para compor looks variados. Estou usando bastante desde que chegou.',
-    'Superou minhas expectativas. Qualidade boa e preço justo. Recomendo!',
-    'Bem embalada e sem avaria. A peça é linda e o caimento ficou ótimo.',
-    'Comprei para usar numa festa e recebi vários elogios. Ótima escolha!'
-  ];
-  var CITIES = [
-    'Asa Norte – Brasília, DF','Asa Sul – Brasília, DF','Lago Sul – Brasília, DF',
-    'Lago Norte – Brasília, DF','Águas Claras – DF','Taguatinga – DF',
-    'Ceilândia – DF','Samambaia – DF','Guará – DF','Sobradinho – DF',
-    'Planaltina – DF','Gama – DF','Santa Maria – DF','Núcleo Bandeirante – DF',
-    'Cruzeiro – Brasília, DF'
-  ];
-  var AVATAR_COLORS = ['#D4679A','#9B3068','#C4956A','#7C6A7D','#4A6FA5','#2E7D4F','#8B4513','#C0392B'];
+    const escolhas = () => ({ piece: st.piece?.name || '', color: st.color, size: st.size, price: precoAtual() });
+    function atualizarLinks() {
+      const href = waLink(msgPeca(p, escolhas()));
+      document.getElementById('btn-wa').href = href;
+      document.getElementById('mbar-wa').href = href;
+    }
 
-  var pid = product.id;
-  var count = 4 + (pid % 3);
-  var grid = document.getElementById('reviews-grid');
-  var label = document.getElementById('reviews-count-label');
-  label.textContent = count + ' avaliações · 5.0 de 5';
+    chipsPiece.addEventListener('click', e => { const b = e.target.closest('[data-piece]'); if (b) { st.piece = pieces[+b.dataset.piece]; renderOpcoes(); } });
+    chipsColor.addEventListener('click', e => { const b = e.target.closest('[data-color]'); if (b) { st.color = colors[+b.dataset.color].name; renderOpcoes(); } });
+    chipsSize.addEventListener('click', e => { const b = e.target.closest('[data-size]'); if (b) { st.size = b.dataset.size; renderOpcoes(); } });
 
-  for (var i = 0; i < count; i++) {
-    // Fórmula com passos coprimos ao tamanho do array — garante variação real entre reviews
-    var nameIdx    = (pid * 13 + i * 7)  % NAMES.length;
-    var commentIdx = (pid * 17 + i * 11) % COMMENTS.length;
-    var cityIdx    = (pid * 11 + i * 4)  % CITIES.length;
-    var daysAgo    = 6 + ((pid * 7 + i * 29) % 160);
-    var date       = new Date(Date.now() - daysAgo * 86400000);
-    var dateStr    = date.toLocaleDateString('pt-BR', { day:'2-digit', month: 'long', year:'numeric' });
-    var name       = NAMES[nameIdx];
-    var initial    = name[0];
-    var color      = AVATAR_COLORS[nameIdx % AVATAR_COLORS.length];
+    /* Pedir sem tamanho escolhido: o tamanho chacoalha e a gente avisa.
+       Peça esgotada não precisa de tamanho (é só um "avise-me"). */
+    function faltaEscolha() {
+      if (p.outOfStock) return false;
+      if (sizesAtuais().length > 1 && !st.size) {
+        chipsSize.classList.remove('is-shake'); void chipsSize.offsetWidth; chipsSize.classList.add('is-shake');
+        const top = document.getElementById('opt-size').getBoundingClientRect().top;
+        if (top < 80 || top > innerHeight - 120) scrollTo({ top: scrollY + top - 140, behavior: 'smooth' });
+        toast('Escolha o tamanho primeiro', false);
+        return true;
+      }
+      return false;
+    }
+    ['btn-wa', 'mbar-wa'].forEach(k => document.getElementById(k).addEventListener('click', e => { if (faltaEscolha()) e.preventDefault(); }));
+    document.getElementById('btn-add').addEventListener('click', () => {
+      if (faltaEscolha()) return;
+      Selecao.add(p, escolhas());
+      toast(`${p.name} entrou na sua seleção`);
+    });
+    renderOpcoes();
 
-    var card = document.createElement('div');
-    card.className = 'review-card reveal';
-    card.innerHTML =
-      '<div class="review-card__header">' +
-        '<div class="review-card__avatar" style="background:' + color + '">' + initial + '</div>' +
-        '<div>' +
-          '<p class="review-card__name">' + name + '</p>' +
-          '<p class="review-card__meta">' + CITIES[cityIdx] + ' · ' + dateStr + '</p>' +
-        '</div>' +
-      '</div>' +
-      '<div class="review-card__stars">★★★★★</div>' +
-      '<p class="review-card__text">' + COMMENTS[commentIdx] + '</p>' +
-      '<span class="review-card__verified"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Compra verificada</span>';
+    /* ---------- Detalhes ---------- */
+    const det = [
+      ['Tecido e composição', p.material],
+      ['Caimento e medidas', p.fit],
+      ['Cuidados', p.care],
+      ['Entrega e retirada', 'Enviamos para todo o Brasil. Você também pode retirar na loja, no Bloco D, Loja 37, Asa Norte. O valor do frete e o prazo são combinados no atendimento pelo WhatsApp.'],
+    ].filter(x => x[1]);
+    document.getElementById('acc').innerHTML = det.map((d, i) => `<details${i ? '' : ' open'}><summary>${d[0]}<i aria-hidden="true"></i></summary><p>${esc(d[1])}</p></details>`).join('');
 
-    grid.appendChild(card);
-    io.observe(card);
-  }
+    /* ---------- Relacionadas ---------- */
+    const mesmas = list.filter(x => x !== p && x.badge !== 'TESTE' && !x.outOfStock && (cat ? cat.test(x) : true));
+    const outras = list.filter(x => x !== p && x.badge !== 'TESTE' && !x.outOfStock && !mesmas.includes(x));
+    const rel = mesmas.concat(outras).slice(0, 4);
+    if (rel.length) {
+      document.getElementById('related-sec').hidden = false;
+      document.getElementById('related').innerHTML = rel.map(cardHTML).join('');
+      if (cat) document.getElementById('related-more').href = 'categoria.html?cat=' + cat.key;
+      observeReveals(document.getElementById('related-sec'));
+    }
+
+    /* ---------- SEO da peça ---------- */
+    const url = productAbsUrl(p);
+    const resumo = (p.description || '').replace(/\s+/g, ' ').trim();
+    const desc = (`${p.name} por ${BRL(p.price)}. ${resumo}`).slice(0, 147).replace(/\s\S*$/, '') + '...';
+    document.title = `${p.name} | COR & FLOR`;
+    const meta = (attr, key, val) => {
+      let m = document.head.querySelector(`meta[${attr}="${key}"]`);
+      if (!m) { m = document.createElement('meta'); m.setAttribute(attr, key); document.head.appendChild(m); }
+      m.setAttribute('content', val);
+    };
+    const abs = f => /^https?:/.test(f) ? f : 'https://coreflor.com.br/' + f.replace(/^\//, '');
+    meta('name', 'description', desc);
+    meta('property', 'og:type', 'product');
+    meta('property', 'og:site_name', 'COR & FLOR');
+    meta('property', 'og:locale', 'pt_BR');
+    meta('property', 'og:url', url);
+    meta('property', 'og:title', `${p.name} | COR & FLOR`);
+    meta('property', 'og:description', desc);
+    meta('property', 'og:image', abs(fotos[0]));
+    meta('name', 'twitter:card', 'summary_large_image');
+    const canon = document.createElement('link'); canon.rel = 'canonical'; canon.href = url; document.head.appendChild(canon);
+    const ld = document.createElement('script'); ld.type = 'application/ld+json';
+    ld.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Product', name: p.name, description: resumo, image: fotos.map(abs), url,
+          sku: 'CF-' + p.id, category: catLabel(p),
+          brand: { '@type': 'Brand', name: 'COR & FLOR' },
+          offers: {
+            '@type': 'Offer', url, priceCurrency: 'BRL', price: Number(p.price).toFixed(2),
+            availability: p.outOfStock ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
+            itemCondition: 'https://schema.org/NewCondition',
+            seller: { '@type': 'ClothingStore', name: 'COR & FLOR', '@id': 'https://coreflor.com.br/#loja' },
+          },
+        },
+        {
+          '@type': 'BreadcrumbList', itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://coreflor.com.br/' },
+            { '@type': 'ListItem', position: 2, name: cat ? cat.label : 'Catálogo', item: 'https://coreflor.com.br/categoria.html' + (cat ? '?cat=' + cat.key : '') },
+            { '@type': 'ListItem', position: 3, name: p.name },
+          ],
+        },
+      ],
+    });
+    document.head.appendChild(ld);
+  });
 })();
-
 </script>
 </body>
 </html>
-
-
-

@@ -210,6 +210,11 @@ const _CORES_HEX = {
   marinho:'#1F2D4A', jeans:'#4A6FA5', marrom:'#6E4B32', caramelo:'#C4956A',
   cinza:'#9A9A9A', prata:'#C9CACE', off:'#F5F2EC', 'off white':'#F5F2EC',
   estampado:'#C98BA5', multicolor:'#C98BA5',
+  natural:'#D4C5A9', cru:'#E9DFCC', 'off-white':'#F5F2EC', terracota:'#B5603E', mostarda:'#C99A2E',
+  lilas:'#B9A3CF', 'lilás':'#B9A3CF', lavanda:'#C7B8E0', coral:'#EE7F6D', salmao:'#F2A38A', 'salmão':'#F2A38A',
+  fucsia:'#C2185B', 'fúcsia':'#C2185B', grafite:'#4A4A4F', chumbo:'#55585E', 'azul marinho':'#1F2D4A',
+  'verde oliva':'#6B6B3A', oliva:'#6B6B3A', bordo:'#6E1B2A', 'bordô':'#6E1B2A', champagne:'#E7D3B5',
+  'animal print':'#C4956A', onca:'#C4956A', 'onça':'#C4956A', zebra:'#E8E4DC', listrado:'#2C2C2C', xadrez:'#8C7E6A',
 };
 function _corParaObjeto(c, i) {
   if (c && typeof c === 'object') return c;

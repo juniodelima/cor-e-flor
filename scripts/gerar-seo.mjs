@@ -62,8 +62,8 @@ const brl = n => 'R$ ' + Number(n).toFixed(2).replace('.', ',');
 function gerarSitemap() {
   const urls = [
     { loc: `${SITE}/`, pri: '1.0', freq: 'daily' },
-    { loc: `${SITE}/visite.html`, pri: '0.9', freq: 'monthly' },
-    { loc: `${SITE}/vale-presente.html`, pri: '0.6', freq: 'monthly' },
+    { loc: `${SITE}/categoria.html`, pri: '0.9', freq: 'daily' },
+    { loc: `${SITE}/visite.html`, pri: '0.8', freq: 'monthly' },
     // categoria vazia não entra no sitemap: página sem peça é conteúdo raso
     ...CATEGORIAS.filter(c => pecasDaCategoria(produtos, c).length)
       .map(c => ({ loc: `${SITE}/categoria.html?cat=${c.slug}`, pri: '0.8', freq: 'weekly' })),
@@ -87,13 +87,13 @@ ${urls.map(u => `  <url>
 function gerarLlms() {
   const txt = `# COR & FLOR
 
-> Loja de moda feminina premium na Asa Norte, em Brasília/DF. Vende vestidos, blusas, conjuntos, calças e blazers na loja física e entrega para todo o Brasil. Telefone e WhatsApp ${LOJA.telefoneFormatado}. ${LOJA.horarioTexto}
+> Loja de moda feminina premium na Asa Norte, em Brasília/DF. O site é um catálogo online de vestidos, blusas, conjuntos, calças e blazers: a cliente escolhe as peças e faz o pedido pelo WhatsApp. Também atende na loja física e entrega para todo o Brasil. Telefone e WhatsApp ${LOJA.telefoneFormatado}. ${LOJA.horarioTexto}
 
 ## Páginas principais
 
-- [Página inicial](${SITE}/): catálogo completo, ofertas da semana e informações da loja física
+- [Página inicial](${SITE}/): catálogo online, como fazer o pedido pelo WhatsApp e informações da loja física
+- [Catálogo completo](${SITE}/categoria.html): todas as peças, com filtro por categoria e preço
 - [Conheça a coleção / cupom de desconto](${SITE}/visite.html): cupom de desconto pelo WhatsApp, amostra das peças e informações da loja física
-- [Vale presente](${SITE}/vale-presente.html): vale presente a partir de R$ 100, enviado por e-mail
 - [Como chegar na loja](${LOJA.maps}): ${LOJA.rua}, ${LOJA.cidade}/${LOJA.uf}
 
 ## Categorias
@@ -103,9 +103,9 @@ ${CATEGORIAS.filter(c => pecasDaCategoria(produtos, c).length)
 
 ## Atendimento
 
-- [WhatsApp](https://wa.me/${LOJA.whatsapp}): atendimento e dúvidas sobre pedidos
+- [WhatsApp](https://wa.me/${LOJA.whatsapp}): pedidos, dúvidas sobre tamanhos e entrega
 - [Instagram](${LOJA.instagram}): novidades e lookbook
-- [Loja física](${LOJA.maps}): ${LOJA.rua}, ${LOJA.cidade}/${LOJA.uf} — trocas e devoluções presenciais
+- [Loja física](${LOJA.maps}): ${LOJA.rua}, ${LOJA.cidade}/${LOJA.uf}, provas, retiradas e trocas presenciais
 
 ## Dados detalhados
 
@@ -119,7 +119,7 @@ function gerarLlmsFull() {
   const linhas = [];
   linhas.push('# COR & FLOR — catálogo e informações completas');
   linhas.push('');
-  linhas.push(`A COR & FLOR é uma loja de moda feminina premium com loja física na Asa Norte, em Brasília/DF, e entrega para todo o Brasil.`);
+  linhas.push(`A COR & FLOR é uma loja de moda feminina premium com loja física na Asa Norte, em Brasília/DF, e entrega para todo o Brasil. O site funciona como catálogo online: não há compra pelo site, os pedidos são feitos pelo WhatsApp ${LOJA.telefoneFormatado}.`);
   linhas.push('');
   linhas.push('## Onde fica e como falar com a loja');
   linhas.push('');
@@ -135,13 +135,13 @@ function gerarLlmsFull() {
   linhas.push(`Sim. A loja física da Cor & Flor fica no ${LOJA.rua}, em ${LOJA.cidade}/${LOJA.uf}. ${LOJA.horarioTexto}`);
   linhas.push('');
   linhas.push('### A Cor & Flor entrega para fora de Brasília?');
-  linhas.push('Sim. A Cor & Flor entrega para todo o Brasil, com frete calculado pelo CEP no carrinho. Pedidos acima de R$ 299 têm frete grátis.');
+  linhas.push('Sim. A Cor & Flor entrega para todo o Brasil. O frete e o prazo são combinados no atendimento pelo WhatsApp, e também é possível retirar na loja.');
+  linhas.push('');
+  linhas.push('### Como comprar na Cor & Flor?');
+  linhas.push(`Pelo catálogo do site, a cliente escolhe as peças, cor e tamanho, monta a sua seleção e envia o pedido pelo WhatsApp ${LOJA.telefoneFormatado}. A loja confirma o estoque, o pagamento e a entrega na conversa. Também dá para comprar direto na loja física.`);
   linhas.push('');
   linhas.push('### Quais formas de pagamento a Cor & Flor aceita?');
-  linhas.push('A Cor & Flor aceita cartão de crédito, Pix e boleto pelo Mercado Pago, além de vale presente da própria loja.');
-  linhas.push('');
-  linhas.push('### Quanto custa o vale presente da Cor & Flor?');
-  linhas.push('O vale presente da Cor & Flor tem valores de R$ 100, R$ 150, R$ 200, R$ 300 ou valor livre, e é enviado por e-mail.');
+  linhas.push('As formas de pagamento são combinadas no atendimento pelo WhatsApp ou na loja física. O site não faz cobranças.');
   linhas.push('');
   linhas.push('### Quais tamanhos a Cor & Flor tem?');
   const tamanhos = [...new Set(produtos.flatMap(p => p.sizes || []))].sort();

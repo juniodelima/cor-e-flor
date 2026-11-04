@@ -3,20 +3,18 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-<title id="page-title">Categoria | COR &amp; FLOR</title>
-<meta name="description" id="page-desc" content="Peças de moda feminina premium da COR & FLOR. Loja física na Asa Norte, Brasília, com entrega para todo o Brasil." />
+<title id="page-title">Catálogo | COR &amp; FLOR</title>
+<meta name="description" id="page-desc" content="Catálogo completo da Cor &amp; Flor, moda feminina em Brasília. Escolha suas peças e faça o pedido pelo WhatsApp." />
 <link rel="canonical" id="page-canonical" href="https://coreflor.com.br/categoria.html" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
-<meta name="theme-color" content="#9B3068" />
+<meta name="theme-color" content="#FBF6F2" />
+<link rel="icon" type="image/webp" href="assets/logo-nova.webp?v=2">
 
-<link rel="icon" type="image/webp" href="assets/logo-nova.webp">
-
-<!-- Open Graph / redes sociais -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="COR &amp; FLOR" />
 <meta property="og:locale" content="pt_BR" />
-<meta property="og:title" id="og-title" content="Coleção | COR &amp; FLOR" />
-<meta property="og:description" content="Peças de moda feminina premium da COR &amp; FLOR, em Brasília." />
+<meta property="og:title" id="og-title" content="Catálogo | COR &amp; FLOR" />
+<meta property="og:description" content="Moda feminina da Cor &amp; Flor, em Brasília. Escolha e peça pelo WhatsApp." />
 <meta property="og:image" content="https://coreflor.com.br/assets/og-cover.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 
@@ -24,370 +22,245 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://yynukxtyiiuwjcmqiktr.supabase.co" crossorigin>
-<!-- Fonte sem bloquear a renderização (o <link rel="stylesheet"> direto trava
-     a pintura da página até o Google responder — chegava a custar ~750ms) -->
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap" onload="this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
-
-<link rel="stylesheet" href="styles.css?v=6" />
-<style>
-  .cat-page { padding: clamp(100px,12vw,160px) 0 clamp(80px,10vw,120px); background: var(--cream); }
-  .cat-page__head {
-    max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter);
-    margin-bottom: 52px;
-    display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 20px;
-  }
-  .cat-page__back {
-    display: inline-flex; align-items: center; gap: 6px;
-    font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
-    color: var(--warm-gray); text-decoration: none;
-    margin-bottom: 20px; display: block;
-  }
-  .cat-page__back:hover { color: var(--rose); }
-  .cat-page__count { font-size: 13px; color: var(--warm-gray); }
-  .cat-page__title { font-family: var(--serif); font-size: clamp(28px,4vw,52px); font-weight: 600; line-height: 1.1; }
-
-  .cat-filter-strip {
-    max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter);
-    display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 48px;
-  }
-  .cat-filter-btn {
-    padding: 8px 20px; border-radius: 999px;
-    border: 1.5px solid rgba(212,103,154,.3);
-    background: #fff; color: var(--warm-gray);
-    font-family: var(--sans); font-size: 12px; font-weight: 600;
-    letter-spacing: 1.2px; text-transform: uppercase; text-decoration: none;
-    cursor: pointer; transition: all .2s;
-  }
-  .cat-filter-btn.active,
-  .cat-filter-btn:hover {
-    background: var(--rose); border-color: var(--rose); color: #fff;
-  }
-
-  .cat-grid {
-    max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter);
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: clamp(20px,2.4vw,36px) clamp(16px,2vw,28px);
-  }
-  .cat-empty {
-    grid-column: 1/-1; text-align: center;
-    padding: 80px 0; color: var(--warm-gray); font-size: 16px;
-  }
-
-  @media (max-width: 1024px) { .cat-grid { grid-template-columns: repeat(3,1fr); } }
-  @media (max-width: 768px)  { .cat-grid { grid-template-columns: repeat(2,1fr); gap: 20px 14px; } .card__add { display: none; } .card__fav { opacity:1; transform:translateY(0); } }
-  @media (max-width: 420px)  { .cat-grid { grid-template-columns: 1fr; } }
-</style>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" onload="this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"></noscript>
+<link rel="stylesheet" href="catalogo.css?v=1" />
 </head>
 <body>
 
-<!-- SVG symbols (subset) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
-    <symbol id="i-heart-fill" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z" fill="currentColor"/></symbol>
-    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  </defs>
-</svg>
-
-<!-- NAV -->
-<header class="nav is-scrolled" id="nav" role="banner">
+<header class="nav is-scrolled" id="nav">
   <div class="nav__inner">
-    <a class="logo" href="index.html" aria-label="COR & FLOR">
-      <img src="assets/logo-nova.webp" class="logo__img" alt="COR &amp; FLOR">
-    </a>
     <nav class="nav__links" aria-label="Principal">
-      <a href="index.html#categorias">Coleções</a>
-      <a href="index.html#novidades">Novidades</a>
-      <a href="index.html#nossa-loja">Nossa Loja</a>
-      <a href="index.html#contato">Contato</a>
+      <a href="categoria.html" class="is-active">Catálogo</a>
+      <a href="index.html#colecoes">Coleções</a>
+      <a href="index.html#como-pedir">Como pedir</a>
+      <a href="index.html#loja">A loja</a>
     </nav>
+    <button class="ic-btn nav__burger" id="burger" aria-label="Abrir menu">
+      <svg class="ic" viewBox="0 0 24 24"><path d="M4 8h16M4 16h11"/></svg>
+    </button>
+    <a class="nav__logo" href="index.html" aria-label="COR &amp; FLOR, início">
+      <img src="assets/logo-nova.webp" width="279" height="159" alt="COR &amp; FLOR">
+    </a>
     <div class="nav__actions">
-      <button class="ic-btn" id="open-cart" aria-label="Abrir carrinho">
-        <svg width="22" height="22"><use href="#i-bag"/></svg>
-        <span class="cart-badge" id="cart-badge">0</span>
+      <button class="ic-btn" id="open-sel" aria-label="Minha seleção">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="ic-btn__count" data-sel-count>0</span>
       </button>
-      <button class="ic-btn nav__hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
-        <svg width="22" height="22"><use href="#i-menu"/></svg>
-      </button>
+      <a class="btn btn--wa nav__wa" data-wa href="https://wa.me/5561999219841">Fale com a gente</a>
     </div>
   </div>
 </header>
 
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <button class="mmenu__close" id="mmenu-close" aria-label="Fechar menu"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <nav class="mmenu__links">
+    <a href="index.html">Início</a>
+    <a href="categoria.html">Catálogo</a>
+    <a href="index.html#como-pedir">Como pedir</a>
+    <a href="index.html#loja">A loja</a>
+    <a href="#" data-open-sel>Minha seleção</a>
+  </nav>
+  <div class="mmenu__foot">
+    <a class="btn btn--wa btn--block" data-wa href="https://wa.me/5561999219841">Pedir pelo WhatsApp</a>
+    <p>Bloco D, Loja 37, Asa Norte, Brasília/DF</p>
+  </div>
+</div>
+
 <main>
-<section class="cat-page">
-  <div class="cat-page__head">
-    <div>
-      <a class="cat-page__back" href="index.html#novidades">
-        ← Voltar para a loja
-      </a>
-      <span class="sec-eyebrow" id="cat-eyebrow">✦ CATEGORIA</span>
-      <h1 class="cat-page__title" id="cat-title">Carregando...</h1>
+  <section class="page-head">
+    <div class="petals" id="petals" aria-hidden="true"></div>
+    <div class="wrap">
+      <nav class="crumbs reveal" aria-label="Você está em">
+        <a href="index.html">Início</a><span aria-hidden="true">/</span><span id="crumb-cur">Catálogo</span>
+      </nav>
+      <div class="page-head__row">
+        <div>
+          <span class="eyebrow reveal" id="cat-eyebrow">Catálogo completo</span>
+          <h1 class="display" id="cat-title" style="margin-top:16px">Todas as <em>peças</em></h1>
+        </div>
+        <p class="page-head__count reveal" id="cat-count">&nbsp;</p>
+      </div>
     </div>
-    <span class="cat-page__count" id="cat-count"></span>
+  </section>
+
+  <div class="toolbar">
+    <div class="wrap toolbar__inner">
+      <div class="pills pills--scroll" id="cat-filters" aria-label="Categorias"></div>
+      <label class="sr-only" for="sort">Ordenar</label>
+      <select class="select" id="sort">
+        <option value="new">Mais novas</option>
+        <option value="low">Menor preço</option>
+        <option value="high">Maior preço</option>
+        <option value="az">Nome (A a Z)</option>
+      </select>
+    </div>
   </div>
 
-  <!-- Filtros rápidos de subcategoria -->
-  <div class="cat-filter-strip" id="cat-filters"></div>
+  <section class="sec" style="padding-top:44px">
+    <div class="wrap">
+      <div class="grid" id="cat-grid" aria-live="polite"></div>
+    </div>
+  </section>
 
-  <div class="cat-grid" id="cat-grid">
-    <!-- produtos injetados por JS -->
-  </div>
-</section>
+  <section class="sec final" style="padding-top:40px">
+    <div class="wrap">
+      <h2 class="display" data-split style="font-size:clamp(2.4rem,6vw,5rem)">Não achou o que <em>procurava?</em></h2>
+      <p class="lead reveal">A loja recebe novidades toda semana e nem tudo chega ao catálogo a tempo. Conta pra gente o que você procura.</p>
+      <div class="final__cta reveal">
+        <a class="btn btn--wa" data-wa href="https://wa.me/5561999219841">Perguntar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
 </main>
 
-<!-- FOOTER -->
 <footer class="foot">
-  <div class="foot__top">
-    <a class="logo logo--foot" href="index.html" aria-label="COR & FLOR">
-      <div class="logo-on-dark">
-        <img src="assets/logo-nova.webp" class="logo__img" alt="COR &amp; FLOR">
+  <div class="wrap">
+    <div class="foot__top">
+      <div>
+        <a class="foot__logo" href="index.html" aria-label="COR &amp; FLOR"><img src="assets/logo-nova.webp" width="279" height="159" alt="COR &amp; FLOR" loading="lazy"></a>
+        <p class="foot__tag">Cor porque a vida pede. Flor porque você merece.</p>
       </div>
-    </a>
-    <p class="foot__tag"><em>Cor porque a vida pede. Flor porque você merece.</em></p>
-  </div>
-  <div class="foot__cols">
-    <div class="foot__col">
-      <h5>Categorias</h5>
-      <a href="categoria.html?cat=vestidos">Vestidos &amp; Saias</a>
-      <a href="categoria.html?cat=blusas">Blusas &amp; Tops</a>
-      <a href="categoria.html?cat=conjuntos">Conjuntos</a>
-      <a href="categoria.html?cat=calcas">Calças</a>
-      <a href="categoria.html?cat=shorts">Shorts</a>
-      <a href="categoria.html?cat=macacoes">Macacões</a>
-      <a href="categoria.html?cat=macaquinhos">Macaquinhos</a>
-      <a href="categoria.html?cat=blazers">Blazers &amp; Coletes</a>
+      <div class="foot__col">
+        <h4>Catálogo</h4>
+        <a href="categoria.html?cat=vestidos">Vestidos &amp; Saias</a>
+        <a href="categoria.html?cat=conjuntos">Conjuntos</a>
+        <a href="categoria.html?cat=blusas">Blusas &amp; Tops</a>
+        <a href="categoria.html?cat=blazers">Blazers &amp; Coletes</a>
+        <a href="categoria.html">Ver tudo</a>
+      </div>
+      <div class="foot__col">
+        <h4>A loja</h4>
+        <span>Bloco D, Loja 37, Asa Norte</span>
+        <span>Brasília/DF</span>
+        <span>Seg a sex, 9h às 18h</span>
+        <span>Sábado, 9h às 16h</span>
+      </div>
+      <div class="foot__col">
+        <h4>Fale com a gente</h4>
+        <a data-wa href="https://wa.me/5561999219841">WhatsApp</a>
+        <a href="tel:+5561999219841">(61) 99921-9841</a>
+        <div class="foot__social">
+          <a href="https://www.instagram.com/coreflorbrasilia" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a>
+          <a data-wa href="https://wa.me/5561999219841" aria-label="WhatsApp"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/></svg></a>
+          <a href="https://maps.app.goo.gl/VtbjoG5acqUdasAJA" target="_blank" rel="noopener" aria-label="Mapa"><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></a>
+        </div>
+      </div>
     </div>
-    <div class="foot__col">
-      <h5>Atendimento</h5>
-      <a href="#">Central de ajuda</a>
-      <a href="#">Trocas &amp; devoluções</a>
-      <a href="#">Formas de pagamento</a>
-      <a href="#">Política de privacidade</a>
+    <div class="foot__big" aria-hidden="true">Cor &amp; Flor</div>
+    <div class="foot__bar">
+      <p><span id="footer-date"></span> · COR &amp; FLOR · Moda feminina em Brasília</p>
+      <p>Bloco D, Loja 37, Asa Norte, Brasília/DF</p>
+      <a class="tel" href="tel:+5561999219841">(61) 99921-9841</a>
+      <p class="muted">© Todos os direitos reservados.</p>
+      <a class="safe-seal" href="https://transparencyreport.google.com/safe-browsing/search?url=https%3A%2F%2Fcoreflor.com.br%2F&amp;hl=pt_BR" target="_blank" rel="noopener noreferrer" title="Verificar a segurança do site no Google Safe Browsing">
+        <svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+        Site Seguro
+      </a>
     </div>
-    <div class="foot__col">
-      <h5>Contato</h5>
-      <p style="font-size:13px;color:rgba(255,255,255,.7);line-height:1.7">
-        (61) 99921-9841<br>
-        Bloco D LJ 37, Asa Norte<br>Brasília, DF
-      </p>
-    </div>
-  </div>
-  <div class="foot__bar">
-    <span>© 2026 Cor &amp; Flor. Todos os direitos reservados.</span>
   </div>
 </footer>
 
-<!-- CART -->
-<div class="cart-veil" id="cart-veil" aria-hidden="true"></div>
-<aside class="cart" id="cart" aria-hidden="true" aria-label="Carrinho">
-  <header class="cart__head">
-    <h3 class="cart__title">Meu carrinho <span id="cart-head-count">(0)</span></h3>
-    <button class="ic-btn" id="close-cart" aria-label="Fechar"><svg width="22" height="22"><use href="#i-x"/></svg></button>
-  </header>
-  <div class="cart__banner"><span>✿</span> Falta <strong id="cart-free-val">R$ 0,00</strong> para frete grátis!</div>
-  <ul class="cart__list" id="cart-list"></ul>
-  <div class="cart__totals">
-    <div class="cart__row"><span>Subtotal</span><strong id="cart-subtotal">R$ 0,00</strong></div>
-    <div class="cart__row cart__row--ship"><span>Frete</span><strong id="cart-ship">Grátis</strong></div>
-  </div>
-  <button class="btn btn--primary cart__cta" id="cart-checkout">Finalizar compra</button>
-  <button class="btn btn--link cart__continue" id="close-cart-2">← Continuar comprando</button>
-</aside>
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script src="supabase-client.js?v=6"></script>
-<script src="products-data.js?v=4"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.0/dist/umd/supabase.js"></script>
+<script src="supabase-client.js?v=7"></script>
+<script src="products-data.js?v=5"></script>
+<script src="catalogo.js?v=1"></script>
 <script>
-/* ---- Config de categorias ---- */
-const CAT_CONFIG = {
-  conjuntos:    { label: 'Conjuntos',        eyebrow: 'CONJUNTOS',         test: p => /conjuntos|conjunto/i.test(p.category) },
-  blusas:       { label: 'Blusas & Tops',    eyebrow: 'BLUSAS & TOPS',     test: p => /blusas|blusa|regata|body/i.test(p.category) },
-  vestidos:     { label: 'Vestidos & Saias', eyebrow: 'VESTIDOS & SAIAS',  test: p => /vestidos|vestido|saia/i.test(p.category) },
-  calcas:       { label: 'Calças',           eyebrow: 'CALÇAS',            test: p => /calcas|calça/i.test(p.category) },
-  shorts:       { label: 'Shorts',           eyebrow: 'SHORTS',            test: p => /shorts|short/i.test(p.category) },
-  macacoes:     { label: 'Macacões',         eyebrow: 'MACACÕES',          test: p => /macacoes|macacão|macacao/i.test(p.category) },
-  macaquinhos:  { label: 'Macaquinhos',      eyebrow: 'MACAQUINHOS',       test: p => /macaquinhos|macaquinho/i.test(p.category) },
-  blazers:      { label: 'Blazers & Coletes',eyebrow: 'BLAZERS & COLETES', test: p => /blazers|blazer/i.test(p.category) },
-};
+(function () {
+  initPetals(document.getElementById('petals'), 8);
 
-const BRL = n => 'R$ ' + Number(n).toFixed(2).replace('.', ',');
-const params  = new URLSearchParams(location.search);
-const catKey  = params.get('cat') || '';
-const config  = CAT_CONFIG[catKey] || { label: 'Todos os Produtos', eyebrow: 'COLEÇÃO COMPLETA', test: () => true };
+  const params = new URLSearchParams(location.search);
+  let catKey = params.get('cat') || '';
+  const grid = document.getElementById('cat-grid');
+  const filters = document.getElementById('cat-filters');
+  const sortSel = document.getElementById('sort');
+  if (params.get('ordem')) sortSel.value = params.get('ordem');
 
-/* ---- Filtros de outras categorias ---- */
-const filterStrip = document.getElementById('cat-filters');
-Object.entries(CAT_CONFIG).forEach(([key, cfg]) => {
-  const a = document.createElement('a');
-  a.className = 'cat-filter-btn' + (key === catKey ? ' active' : '');
-  a.href = 'categoria.html?cat=' + key;
-  a.textContent = cfg.label;
-  filterStrip.appendChild(a);
-});
+  grid.innerHTML = Array.from({ length: 8 }, () => '<article class="card"><div class="card__media"></div></article>').join('');
 
-/* ---- Render grid (aguarda overrides do painel: produto ativo/inativo, estoque) ---- */
-const grid = document.getElementById('cat-grid');
-(typeof applyProductOverrides === 'function' ? applyProductOverrides(products).catch(() => products) : Promise.resolve(products))
-  .then(() => {
-    const filtered = products.filter(config.test);
+  /* Título da categoria: a última palavra ganha itálico rosa */
+  const tituloHTML = label => {
+    const partes = label.split(' ');
+    const ult = partes.pop();
+    return (partes.length ? esc(partes.join(' ')) + ' ' : '') + '<em>' + esc(ult) + '</em>';
+  };
 
-    document.title = config.label + ' | COR & FLOR';
-    document.getElementById('page-title').textContent = config.label + ' | COR & FLOR';
+  catalogReady.then(list => {
+    const vitrine = list.filter(p => p.badge !== 'TESTE');
+    const ordemOriginal = new Map(vitrine.map((p, i) => [p, i]));
+    const cats = CATS.filter(c => vitrine.some(c.test));
 
-    /* ---- SEO da página: canonical, description e schema da coleção ----
-       Cada categoria precisa do seu próprio title/description/canonical.
-       Sem isso o Google vê 5 páginas idênticas e escolhe indexar só uma. */
-    const desc = `${config.label} da COR & FLOR: ${filtered.length} peça${filtered.length !== 1 ? 's' : ''} de moda feminina premium. Loja física na Asa Norte, Brasília, e entrega para todo o Brasil.`;
-    document.getElementById('page-desc').setAttribute('content', desc);
-    document.getElementById('og-title').setAttribute('content', config.label + ' | COR & FLOR');
-    document.getElementById('page-canonical').href =
-      'https://coreflor.com.br/categoria.html' + (catKey ? '?cat=' + catKey : '');
+    const pill = (key, label, n) => `<a class="pill${key === catKey ? ' is-active' : ''}" href="categoria.html${key ? '?cat=' + key : ''}" data-k="${key}">${label} <small>${n}</small></a>`;
+    filters.innerHTML = pill('', 'Todas', vitrine.length) + cats.map(c => pill(c.key, c.label, vitrine.filter(c.test).length)).join('');
 
-    const ld = document.createElement('script');
-    ld.type = 'application/ld+json';
-    ld.textContent = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'CollectionPage',
-      name: config.label + ' | COR & FLOR',
-      description: desc,
-      url: 'https://coreflor.com.br/categoria.html' + (catKey ? '?cat=' + catKey : ''),
-      inLanguage: 'pt-BR',
-      isPartOf: { '@type': 'WebSite', name: 'COR & FLOR', url: 'https://coreflor.com.br/' },
-      breadcrumb: {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
+    const render = (animarTitulo) => {
+      const cfg = CATS.find(c => c.key === catKey);
+      const label = cfg ? cfg.label : 'Todas as peças';
+      let lista = cfg ? vitrine.filter(cfg.test) : vitrine.slice();
+
+      const s = sortSel.value;
+      lista.sort((a, b) =>
+        s === 'low' ? a.price - b.price :
+        s === 'high' ? b.price - a.price :
+        s === 'az' ? a.name.localeCompare(b.name, 'pt-BR') :
+        ordemOriginal.get(b) - ordemOriginal.get(a));
+      /* Esgotadas sempre por último */
+      lista.sort((a, b) => (a.outOfStock ? 1 : 0) - (b.outOfStock ? 1 : 0));
+
+      const h1 = document.getElementById('cat-title');
+      h1.innerHTML = tituloHTML(label);
+      if (animarTitulo) { h1.classList.remove('split', 'is-in'); delete h1.dataset.split; splitWords(h1); h1.classList.add('split'); requestAnimationFrame(() => requestAnimationFrame(() => h1.classList.add('is-in'))); }
+      document.getElementById('cat-eyebrow').textContent = cfg ? 'Coleção' : 'Catálogo completo';
+      document.getElementById('crumb-cur').textContent = cfg ? label : 'Catálogo';
+      document.getElementById('cat-count').textContent = lista.length + (lista.length === 1 ? ' peça' : ' peças');
+
+      grid.innerHTML = lista.length ? lista.map(cardHTML).join('')
+        : '<div class="empty" style="grid-column:1/-1"><h3>Nada por aqui ainda</h3><p>Essa coleção está sendo renovada. Fale com a gente no WhatsApp.</p></div>';
+      observeReveals(grid);
+
+      /* SEO de cada categoria: título, descrição, canonical e schema próprios */
+      const titulo = label + ' | COR & FLOR';
+      document.title = titulo;
+      document.getElementById('og-title').setAttribute('content', titulo);
+      const desc = `${label} da Cor & Flor: ${lista.length} ${lista.length === 1 ? 'peça' : 'peças'} de moda feminina em Brasília. Escolha e peça pelo WhatsApp.`.slice(0, 150);
+      document.getElementById('page-desc').setAttribute('content', desc);
+      const url = 'https://coreflor.com.br/categoria.html' + (catKey ? '?cat=' + catKey : '');
+      document.getElementById('page-canonical').href = url;
+      let ld = document.getElementById('ld-cat');
+      if (!ld) { ld = document.createElement('script'); ld.type = 'application/ld+json'; ld.id = 'ld-cat'; document.head.appendChild(ld); }
+      ld.textContent = JSON.stringify({
+        '@context': 'https://schema.org', '@type': 'CollectionPage',
+        name: titulo, description: desc, url, inLanguage: 'pt-BR',
+        isPartOf: { '@type': 'WebSite', name: 'COR & FLOR', url: 'https://coreflor.com.br/' },
+        breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://coreflor.com.br/' },
-          { '@type': 'ListItem', position: 2, name: config.label },
-        ],
-      },
-      mainEntity: {
-        '@type': 'ItemList',
-        numberOfItems: filtered.length,
-        itemListElement: filtered.map((p, i) => ({
-          '@type': 'ListItem',
-          position: i + 1,
-          url: 'https://coreflor.com.br/produto.html?id=' + p.id,
-          name: p.name,
-        })),
-      },
-    });
-    document.head.appendChild(ld);
-
-    document.getElementById('cat-eyebrow').textContent = '✦ ' + config.eyebrow;
-    document.getElementById('cat-title').textContent = config.label;
-    document.getElementById('cat-count').textContent = filtered.length + ' peça' + (filtered.length !== 1 ? 's' : '');
-
-    if (!filtered.length) {
-      grid.innerHTML = '<p class="cat-empty">Nenhuma peça encontrada nesta categoria.</p>';
-      return;
-    }
-    filtered.forEach((p, i) => {
-      const badgeClass = p.badge === 'SALE' ? 'card__badge--sale' : p.badge === 'EXCLUSIVO' ? 'card__badge--exclusive' : '';
-      const badge   = p.badge ? `<span class="card__badge ${badgeClass}">${p.badge}</span>` : '';
-      const was     = p.originalPrice ? `<span class="card__price-was">${BRL(p.originalPrice)}</span>` : '';
-      const swatches = p.colors.map(c => `<span class="card__sw" style="background:${c.hex||c}"></span>`).join('');
-      const soldOutBadge = p.outOfStock ? `<span class="card__badge card__badge--soldout">Sem estoque</span>` : '';
-      const addBtnHtml = p.outOfStock
-        ? `<button class="card__add is-disabled" disabled>Sem estoque</button>`
-        : `<button class="card__add" data-add="${p.id}"><svg width="14" height="14"><use href="#i-bag"/></svg> Adicionar</button>`;
-
-      const el = document.createElement('article');
-      el.className = 'card' + (p.outOfStock ? ' is-soldout' : '');
-
-      el.dataset.id = p.id;
-      el.innerHTML = `
-        <div class="card__media">
-          ${soldOutBadge || badge}
-          <button class="card__fav" aria-label="Favoritar ${p.name}">
-            <svg width="18" height="18"><use href="#i-heart"/></svg>
-          </button>
-          <img src="${p.image}" alt="${p.name}" loading="lazy"/>
-          ${addBtnHtml}
-        </div>
-        <div class="card__body">
-          <span class="card__cat">${p.category}</span>
-          <h3 class="card__name"><a href="produto.html?id=${p.id}" style="color:inherit">${p.name}</a></h3>
-          <div class="card__price">
-            <span class="card__price-now">${BRL(p.price)}</span>
-            ${was}
-          </div>
-          <div class="card__colors">${swatches}</div>
-        </div>`;
-
-      el.querySelector('.card__media').addEventListener('click', e => {
-        if (!e.target.closest('button')) window.location.href = `produto.html?id=${p.id}`;
+          { '@type': 'ListItem', position: 2, name: label },
+        ] },
+        mainEntity: { '@type': 'ItemList', numberOfItems: lista.length,
+          itemListElement: lista.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: 'https://coreflor.com.br/produto.html?id=' + p.id, name: p.name })) },
       });
-      grid.appendChild(el);
+    };
+
+    /* Troca de categoria sem recarregar a página */
+    filters.addEventListener('click', e => {
+      const a = e.target.closest('[data-k]'); if (!a) return;
+      e.preventDefault();
+      catKey = a.dataset.k;
+      filters.querySelectorAll('.pill').forEach(x => x.classList.toggle('is-active', x === a));
+      history.pushState(null, '', a.getAttribute('href'));
+      render(true);
+      const top = document.querySelector('.toolbar').getBoundingClientRect().top + scrollY - 10;
+      if (scrollY > top) scrollTo({ top, behavior: reduceMotion ? 'auto' : 'smooth' });
     });
+    addEventListener('popstate', () => {
+      catKey = new URLSearchParams(location.search).get('cat') || '';
+      filters.querySelectorAll('.pill').forEach(x => x.classList.toggle('is-active', x.dataset.k === catKey));
+      render(true);
+    });
+    sortSel.addEventListener('change', () => render(false));
+    render(true);
   });
-
-/* ---- Cart (simplificado) ---- */
-let cartState = JSON.parse(localStorage.getItem('cf_cart') || '[]');
-const updateBadge = () => {
-  const total = cartState.reduce((s, i) => s + i.qty, 0);
-  document.getElementById('cart-badge').textContent = total;
-  document.getElementById('cart-head-count').textContent = '(' + total + ')';
-};
-updateBadge();
-
-const openCart  = () => { document.getElementById('cart').setAttribute('aria-hidden','false'); document.getElementById('cart-veil').setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; };
-const closeCart = () => { document.getElementById('cart').setAttribute('aria-hidden','true');  document.getElementById('cart-veil').setAttribute('aria-hidden','true');  document.body.style.overflow=''; };
-document.getElementById('open-cart').addEventListener('click', openCart);
-document.getElementById('close-cart').addEventListener('click', closeCart);
-document.getElementById('close-cart-2').addEventListener('click', closeCart);
-document.getElementById('cart-veil').addEventListener('click', closeCart);
-
-/* Finalizar compra → checkout */
-document.getElementById('cart-checkout').addEventListener('click', () => {
-  if (!cartState.length) return;
-  window.location.href = 'checkout.html';
-});
-
-grid.addEventListener('click', e => {
-  const fav = e.target.closest('.card__fav');
-  if (fav) { fav.classList.toggle('is-on'); fav.querySelector('use').setAttribute('href', fav.classList.contains('is-on') ? '#i-heart-fill' : '#i-heart'); return; }
-  const add = e.target.closest('[data-add]');
-  if (add) {
-    const id = parseInt(add.dataset.add);
-    const p = products.find(x => x.id === id);
-    if (!p) return;
-    const existing = cartState.find(x => x.id === id);
-    if (existing) existing.qty++;
-    else cartState.push({ id, name: p.name, price: p.price, image: p.image, qty: 1 });
-    localStorage.setItem('cf_cart', JSON.stringify(cartState));
-    updateBadge();
-    add.textContent = '✓ Adicionado!';
-    setTimeout(() => { add.innerHTML = '<svg width="14" height="14"><use href="#i-bag"/></svg> Adicionar'; }, 1600);
-  }
-});
-
-/* ---- Nav ---- */
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => nav.classList.toggle('is-scrolled', window.scrollY > 60), { passive: true });
-
-/* ---- Reveal ---- */
-const io = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
-}, { threshold: 0.08 });
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-/* ---- Mobile menu ---- */
-const burger = document.getElementById('hamburger');
-if (burger) burger.addEventListener('click', () => {
-  const expanded = burger.getAttribute('aria-expanded') === 'true';
-  burger.setAttribute('aria-expanded', !expanded);
-});
+})();
 </script>
 </body>
 </html>
-
-
-

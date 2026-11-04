@@ -8,8 +8,6 @@ Allow: /
 Disallow: /admin.html
 Disallow: /admin-login.html
 Disallow: /admin-register.html
-Disallow: /conta.html
-Disallow: /checkout.html
 Disallow: /api/
 Disallow: /uploads/
 

@@ -4,6 +4,11 @@
     "api/send-message.js":  { "maxDuration": 15 },
     "api/conversations.js": { "maxDuration": 15 }
   },
+  "redirects": [
+    { "source": "/checkout.html",      "destination": "/categoria.html", "permanent": true },
+    { "source": "/conta.html",         "destination": "/",               "permanent": true },
+    { "source": "/vale-presente.html", "destination": "/",               "permanent": true }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",
@@ -14,15 +19,7 @@
       "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }]
     },
     {
-      "source": "/styles\\.css",
-      "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }]
-    },
-    {
-      "source": "/script\\.js",
-      "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }]
-    },
-    {
-      "source": "/products-data\\.js",
+      "source": "/(catalogo\\.css|catalogo\\.js|products-data\\.js|supabase-client\\.js)",
       "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }]
     },
     {
