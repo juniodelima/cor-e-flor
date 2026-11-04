@@ -7,7 +7,7 @@
 <meta name="description" content="Catálogo online da Cor &amp; Flor, moda feminina na Asa Norte, Brasília. Vestidos, conjuntos e blusas. Escolha e peça pelo WhatsApp." />
 <link rel="canonical" href="https://coreflor.com.br/" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
-<meta name="theme-color" content="#FBF6F2" />
+<meta name="theme-color" content="#3A1528" />
 <link rel="icon" type="image/webp" href="assets/logo-nova.webp?v=2">
 <link rel="apple-touch-icon" href="assets/logo-nova.webp?v=2">
 
@@ -32,7 +32,8 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" onload="this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"></noscript>
 <link rel="preload" as="image" href="assets/hero-conjunto.webp" fetchpriority="high">
-<link rel="stylesheet" href="catalogo.css?v=1" />
+<link rel="preload" as="image" href="assets/logo-clara.webp">
+<link rel="stylesheet" href="catalogo.css?v=2" />
 
 <script type="application/ld+json">
 {
@@ -76,7 +77,7 @@
 }
 </script>
 </head>
-<body>
+<body class="has-hero">
 
 <div class="veil" id="veil" aria-hidden="true"><img src="assets/logo-nova.webp" width="279" height="159" alt=""></div>
 
@@ -93,7 +94,8 @@
       <svg class="ic" viewBox="0 0 24 24"><path d="M4 8h16M4 16h11"/></svg>
     </button>
     <a class="nav__logo" href="#top" aria-label="COR &amp; FLOR, início">
-      <img src="assets/logo-nova.webp" width="279" height="159" alt="COR &amp; FLOR">
+      <img class="logo-dark" src="assets/logo-nova.webp" width="279" height="159" alt="COR &amp; FLOR">
+      <img class="logo-light" src="assets/logo-clara.webp" width="279" height="159" alt="" aria-hidden="true">
     </a>
     <div class="nav__actions">
       <button class="ic-btn" id="open-sel" aria-label="Minha seleção">
@@ -126,41 +128,53 @@
 <main id="top">
 
 <!-- ===== HERO ===== -->
-<section class="hero" aria-label="Apresentação">
+<section class="hero" id="hero" aria-label="Apresentação">
+  <div class="hero__media" id="hero-media">
+    <div class="hs is-on"><img src="assets/hero-conjunto.webp" width="1448" height="1086" alt="Conjunto da coleção Cor &amp; Flor" fetchpriority="high" decoding="async"></div>
+    <div class="hs"><img src="assets/hero-blusa.webp" width="1448" height="1086" alt="Blusa da coleção Cor &amp; Flor" loading="lazy" decoding="async"></div>
+    <div class="hs"><img src="assets/hero-vestido.webp" width="1448" height="1086" alt="Vestido da coleção Cor &amp; Flor" loading="lazy" decoding="async"></div>
+  </div>
   <div class="petals" id="petals" aria-hidden="true"></div>
-  <div class="wrap hero__grid">
-    <div class="hero__copy">
-      <span class="eyebrow fade-up">Catálogo online · Coleção 2026</span>
-      <h1 class="display hero__title" style="margin-top:22px">
-        <span class="line"><span>Vista cor,</span></span>
-        <span class="line"><span><em>floresça</em></span></span>
-        <span class="line"><span>do seu jeito.</span></span>
-      </h1>
-      <p class="lead hero__sub fade-up d1">Peças escolhidas a dedo na nossa loja da Asa Norte. Navegue pelo catálogo, separe as que você amou e finalize o pedido com a gente pelo WhatsApp.</p>
-      <div class="hero__cta fade-up d2">
-        <a class="btn btn--rose" href="#catalogo">Ver o catálogo
-          <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-5-6 6 6-6 6"/></svg>
-        </a>
-        <a class="link-arrow" href="#como-pedir"><span>Como funciona o pedido</span><svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-5-6 6 6-6 6"/></svg></a>
+  <div class="wrap hero__inner">
+    <div class="hero__slides">
+      <div class="hc is-on">
+        <span class="eyebrow hc__eb">Nova coleção · Primavera 2026</span>
+        <h1 class="display hero__title"><span class="line"><span>Vista cor,</span></span><span class="line"><span><em>floresça</em> do</span></span><span class="line"><span>seu jeito.</span></span></h1>
+        <p class="hc__sub">Peças escolhidas a dedo na nossa loja da Asa Norte. Escolha no catálogo e finalize com a gente pelo WhatsApp.</p>
+        <div class="hc__cta">
+          <a class="btn btn--light" href="#catalogo">Ver o catálogo <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-5-6 6 6-6 6"/></svg></a>
+          <a class="hc__wa" data-wa href="https://wa.me/5561999219841"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm4.52 12c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg><span>Pedir pelo WhatsApp</span></a>
+        </div>
       </div>
-      <div class="hero__meta fade-up d3">
-        <span><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Loja física em Brasília</span>
-        <span><svg class="ic" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>Enviamos para todo o Brasil</span>
+      <div class="hc" aria-hidden="true">
+        <span class="eyebrow hc__eb">Blusas &amp; tops</span>
+        <p class="display hero__title"><span class="line"><span>Sofisticação</span></span><span class="line"><span>em cada</span></span><span class="line"><span><em>detalhe.</em></span></span></p>
+        <p class="hc__sub">Peças que revelam quem você é, com elegância e personalidade.</p>
+        <div class="hc__cta">
+          <a class="btn btn--light" href="categoria.html?cat=blusas" tabindex="-1">Ver blusas <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-5-6 6 6-6 6"/></svg></a>
+          <a class="hc__wa" data-wa href="https://wa.me/5561999219841" tabindex="-1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm4.52 12c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg><span>Pedir pelo WhatsApp</span></a>
+        </div>
+      </div>
+      <div class="hc" aria-hidden="true">
+        <span class="eyebrow hc__eb">Vestidos &amp; saias</span>
+        <p class="display hero__title"><span class="line"><span>Vista-se</span></span><span class="line"><span>de <em>memórias.</em></span></span></p>
+        <p class="hc__sub">Vestidos que transformam momentos em histórias inesquecíveis.</p>
+        <div class="hc__cta">
+          <a class="btn btn--light" href="categoria.html?cat=vestidos" tabindex="-1">Ver vestidos <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-5-6 6 6-6 6"/></svg></a>
+          <a class="hc__wa" data-wa href="https://wa.me/5561999219841" tabindex="-1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm4.52 12c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg><span>Pedir pelo WhatsApp</span></a>
+        </div>
       </div>
     </div>
-
-    <div class="hero__art" aria-hidden="true">
-      <div class="arch arch--b"><img src="assets/hero-vestido.webp" width="1448" height="1086" alt="" data-parallax=".06" decoding="async"></div>
-      <div class="arch arch--a"><img src="assets/hero-conjunto.webp" width="1448" height="1086" alt="" data-parallax=".1" fetchpriority="high" decoding="async"></div>
-      <div class="arch arch--c"><img src="assets/hero-blusa.webp" width="1448" height="1086" alt="" data-parallax=".05" decoding="async"></div>
-      <div class="badge-spin">
-        <svg class="ring" viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text><textPath href="#circ">Cor &amp; Flor · Asa Norte · Brasília · </textPath></text></svg>
-        <svg class="core" viewBox="-50 -50 100 100"><g fill="currentColor"><path d="M0,-4 C-10,-6 -20,-18 -16,-32 C-10,-44 4,-44 6,-32 C8,-22 6,-12 0,-4Z"/><path d="M0,-4 C-10,-6 -20,-18 -16,-32 C-10,-44 4,-44 6,-32 C8,-22 6,-12 0,-4Z" transform="rotate(45)"/><path d="M0,-4 C-10,-6 -20,-18 -16,-32 C-10,-44 4,-44 6,-32 C8,-22 6,-12 0,-4Z" transform="rotate(90)"/><path d="M0,-4 C-10,-6 -20,-18 -16,-32 C-10,-44 4,-44 6,-32 C8,-22 6,-12 0,-4Z" transform="rotate(135)"/><path d="M0,-4 C-10,-6 -20,-18 -16,-32 C-10,-44 4,-44 6,-32 C8,-22 6,-12 0,-4Z" transform="rotate(180)"/><path d="M0,-4 C-10,-6 -20,-18 -16,-32 C-10,-44 4,-44 6,-32 C8,-22 6,-12 0,-4Z" transform="rotate(225)"/><path d="M0,-4 C-10,-6 -20,-18 -16,-32 C-10,-44 4,-44 6,-32 C8,-22 6,-12 0,-4Z" transform="rotate(270)"/><path d="M0,-4 C-10,-6 -20,-18 -16,-32 C-10,-44 4,-44 6,-32 C8,-22 6,-12 0,-4Z" transform="rotate(315)"/></g></svg>
-      </div>
-      <div class="hero__chip">
-        <i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Z"/></svg></i>
-        <span><strong>Pedido pelo WhatsApp</strong>Atendimento de pessoa para pessoa</span>
-      </div>
+  </div>
+  <div class="wrap hero__bar">
+    <div class="hero__navs">
+      <button class="hn is-on" type="button" data-slide="0" aria-label="Mostrar slide 1"><b>01</b><span>Coleção</span><i></i></button>
+      <button class="hn" type="button" data-slide="1" aria-label="Mostrar slide 2"><b>02</b><span>Blusas</span><i></i></button>
+      <button class="hn" type="button" data-slide="2" aria-label="Mostrar slide 3"><b>03</b><span>Vestidos</span><i></i></button>
+    </div>
+    <div class="hero__chip">
+      <i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm4.52 12c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg></i>
+      <span><strong>Pedido pelo WhatsApp</strong>Atendimento de pessoa para pessoa</span>
     </div>
   </div>
 </section>
@@ -431,16 +445,64 @@
   const grupo = '<div class="marquee__group">' + frases.map(f => `<span class="marquee__item">${f}</span><span class="marquee__item">${ICON.flower}</span>`).join('') + '</div>';
   document.getElementById('marquee').innerHTML = grupo + grupo;
 
-  /* Parallax suave das fotos do hero (só desktop) */
-  const par = window.matchMedia('(hover: hover) and (min-width: 961px)').matches && !reduceMotion
-    ? Array.from(document.querySelectorAll('[data-parallax]')) : [];
-  if (par.length) {
+  /* ===== Hero: fotos em tela cheia trocando sozinhas ===== */
+  const hero = document.getElementById('hero');
+  const hsEls = hero.querySelectorAll('.hs');
+  const hcEls = hero.querySelectorAll('.hc');
+  const hnEls = hero.querySelectorAll('.hn');
+  const DUR = 7000;
+  hero.style.setProperty('--hero-dur', DUR + 'ms');
+  let cur = 0, timer = null, restante = DUR, inicio = 0;
+
+  const irSlide = i => {
+    cur = (i + hsEls.length) % hsEls.length;
+    [hsEls, hcEls, hnEls].forEach(list => list.forEach((el, k) => el.classList.toggle('is-on', k === cur)));
+    hcEls.forEach((el, k) => {
+      el.setAttribute('aria-hidden', k === cur ? 'false' : 'true');
+      el.querySelectorAll('a').forEach(a => { if (k === cur) a.removeAttribute('tabindex'); else a.tabIndex = -1; });
+    });
+    agendar(DUR);
+  };
+  const agendar = ms => {
+    clearTimeout(timer);
+    restante = ms; inicio = Date.now();
+    if (!reduceMotion) timer = setTimeout(() => irSlide(cur + 1), ms);
+  };
+  const pausar = () => { if (hero.classList.contains('is-paused')) return; clearTimeout(timer); restante -= Date.now() - inicio; hero.classList.add('is-paused'); };
+  const seguir = () => { if (!hero.classList.contains('is-paused')) return; hero.classList.remove('is-paused'); agendar(Math.max(800, restante)); };
+
+  hnEls.forEach(b => b.addEventListener('click', () => irSlide(+b.dataset.slide)));
+  if (matchMedia('(hover: hover)').matches) {
+    hero.querySelector('.hero__slides').addEventListener('mouseenter', pausar);
+    hero.querySelector('.hero__slides').addEventListener('mouseleave', seguir);
+  }
+  document.addEventListener('visibilitychange', () => document.hidden ? pausar() : seguir());
+
+  /* Arrastar para o lado no celular */
+  let x0 = null, y0 = null;
+  hero.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  hero.addEventListener('touchend', e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) irSlide(cur + (dx < 0 ? 1 : -1));
+    x0 = null;
+  }, { passive: true });
+
+  /* Só começa a contar depois que o véu de abertura sai */
+  const comecar = () => agendar(DUR);
+  if (document.documentElement.classList.contains('is-ready')) comecar();
+  else new MutationObserver((m, obs) => { if (document.documentElement.classList.contains('is-ready')) { obs.disconnect(); comecar(); } })
+    .observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+
+  /* Parallax: a foto desce mais devagar que a rolagem */
+  const media = document.getElementById('hero-media');
+  if (!reduceMotion) {
     let tick = false;
     addEventListener('scroll', () => {
       if (tick) return; tick = true;
       requestAnimationFrame(() => {
         const y = scrollY;
-        if (y < innerHeight * 1.2) par.forEach(img => { img.style.translate = `0 ${(-y * img.dataset.parallax).toFixed(1)}px`; });
+        if (y < innerHeight * 1.2) media.style.transform = `translate3d(0, ${(y * 0.28).toFixed(1)}px, 0)`;
         tick = false;
       });
     }, { passive: true });
