@@ -638,13 +638,15 @@ main, header, footer, section { position: relative; }
 .foot__social { display: flex; gap: 10px; margin-top: 6px; }
 .foot__social a { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.18); transition: background .3s, color .3s, transform .4s var(--ease); padding: 0; }
 .foot__social a:hover { background: #fff; color: var(--ink); transform: translateY(-3px); }
-.foot__big {
-  font-family: var(--serif); font-style: italic; font-weight: 500;
-  font-size: clamp(4rem, 17vw, 15rem); line-height: .9; text-align: center;
-  color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.14);
-  margin: 40px 0 10px; white-space: nowrap; letter-spacing: -.02em;
+.foot__dev {
+  display: inline-flex; align-items: center; gap: 12px; margin-bottom: 8px;
+  padding: 11px 20px; border: 1px solid rgba(255,255,255,.14); border-radius: 999px;
+  background: rgba(255,255,255,.03); color: rgba(255,255,255,.6); font-size: 14px;
+  transition: border-color .3s, background .3s, transform .4s var(--ease);
 }
-.foot__bar { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-size: 13px; }
+.foot__dev img { height: 22px; width: auto; display: block; }
+.foot__dev:hover { border-color: rgba(255,255,255,.32); background: rgba(255,255,255,.07); transform: translateY(-2px); }
+.foot__bar { padding-top: 40px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-size: 13px; }
 .foot__bar p { margin: 0; color: rgba(255,255,255,.55); }
 .foot__bar .muted { color: rgba(255,255,255,.32); font-size: 12px; }
 .foot__bar a.tel { color: var(--blush-2); font-weight: 600; white-space: nowrap; }

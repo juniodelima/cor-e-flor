@@ -376,7 +376,7 @@ function initProtection() {
 
 function initFooter() {
   const d = $('#footer-date');
-  if (d) d.textContent = new Date().toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
+  if (d) d.textContent = new Date().getFullYear();
 }
 
 function hideVeil() {
